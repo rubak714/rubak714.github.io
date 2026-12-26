@@ -998,7 +998,7 @@ section[id] { scroll-margin-top: 60px; }
 }
 .ai-links a, .work-card a { display: inline-flex; align-items: center; min-height: 40px; }
 .ai-links a:focus-visible, .work-card a:focus-visible, .ai-note a:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
-.next-card { border-style: dashed; background: transparent; }
+.next-card { border: 1px dashed var(--border-2); background: transparent; align-self: start; }
 .next-list { list-style: none; font-size: 15px; line-height: 1.7; display: flex; flex-direction: column; gap: 16px; }
 .next-list strong { display: block; font-family: var(--display); font-size: 18px; color: var(--text); }
 .ai-note {
@@ -1252,6 +1252,9 @@ footer {
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .fact-bar-inner { grid-template-columns: repeat(2, 1fr); }
 }
+.nav-links a, .nav-cta { white-space: nowrap; }
+@media (max-width: 1100px) { .nav-links { gap: 1.4rem; } }
+@media (max-width: 960px) { .nav-links, .hero-stats { display: none; } }
 @media (max-width: 560px) {
   .work-grid { grid-template-columns: 1fr; }
 }
@@ -1526,7 +1529,7 @@ footer {
           <h3 class="proj-name">HandoffLens</h3>
           <p class="proj-desc">Finds the cases that get stuck between two teams, and writes a one-page weekly brief: what to decide, who owns it, and how to measure it.</p>
           <dl class="ai-facts">
-            <dt>Result</dt><dd>In 24,644 real, anonymous IT cases, 5% of the handoffs caused 65% of all the waiting.</dd>
+            <dt>Result</dt><dd>In 24,644 real, anonymous IT cases, 5% of the handoffs hold 65% of all the waiting.</dd>
             <dt>Limit</dt><dd>Public data from 2016. The recommendations have not been tried in a company.</dd>
           </dl>
           <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">pandas</span><span class="proj-tag">Streamlit</span><span class="proj-tag">Process Analysis</span></div>
