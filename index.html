@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<meta name="description" content="Rubaiya Kabir Pranti. Graduate AI and Automation Engineer with a background in IT administration, data analysis and machine learning research. M.Sc. TH Köln. AZ-104 and Terraform Associate certified. Based in Bonn, Germany."/>
-<title>Rubaiya Kabir Pranti | Graduate AI &amp; Automation Engineer</title>
+<meta name="description" content="Rubaiya Kabir Pranti. Graduate AI and Machine Learning Engineer in Bonn, Germany. Machine learning thesis at TH Köln, two peer-reviewed papers, AZ-104 and Terraform certified. Looking for a junior role or an internship in AI or machine learning."/>
+<title>Rubaiya Kabir Pranti | Graduate AI &amp; Machine Learning Engineer</title>
 
 <!-- Fonts: Manrope (display) + Inter (body) + JetBrains Mono (code) — Google Fonts only -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -37,7 +37,7 @@
 
   --text:      #eef2ff;
   --text-2:    #94a3b8;
-  --text-3:    #475569;
+  --text-3:    #8291a8;
 
   --display: 'Manrope', system-ui, sans-serif;
   --sans:    'Inter', system-ui, sans-serif;
@@ -942,8 +942,8 @@ nav {
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    HOW I WORK + FEATURED AI PROJECTS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
-#approach { padding-bottom: 1.5rem; }
-#ai-projects { padding-top: 4rem; }
+#roles, #approach { padding-bottom: 1.5rem; }
+#ai-projects, #projects { padding-top: 4rem; }
 section[id] { scroll-margin-top: 60px; }
 .work-grid {
   display: grid;
@@ -959,6 +959,8 @@ section[id] { scroll-margin-top: 60px; }
   flex-direction: column;
   gap: 8px;
 }
+.work-card .role-names { flex: none; color: var(--text); font-weight: 600; }
+.sk-note { font-size: 13.5px; color: var(--text-2); line-height: 1.6; margin: -6px 0 14px; }
 .work-card h3 {
   font-family: var(--display);
   font-size: 17px;
@@ -988,7 +990,7 @@ section[id] { scroll-margin-top: 60px; }
 }
 .ai-facts dd { margin-bottom: 10px; }
 .ai-facts dd:last-child { margin-bottom: 0; }
-.ai-body .proj-tag, .next-list { color: var(--text-2); }
+.ai-body .proj-tag { color: var(--text-2); }
 .ai-links { display: flex; flex-wrap: wrap; gap: 0 18px; }
 .ai-links a, .work-card a, .ai-note a {
   color: var(--ice);
@@ -998,9 +1000,6 @@ section[id] { scroll-margin-top: 60px; }
 }
 .ai-links a, .work-card a { display: inline-flex; align-items: center; min-height: 40px; }
 .ai-links a:focus-visible, .work-card a:focus-visible, .ai-note a:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
-.next-card { border: 1px dashed var(--border-2); background: transparent; align-self: start; }
-.next-list { list-style: none; font-size: 15px; line-height: 1.7; display: flex; flex-direction: column; gap: 16px; }
-.next-list strong { display: block; font-family: var(--display); font-size: 18px; color: var(--text); }
 .ai-note {
   margin-top: 24px;
   padding: 18px 22px;
@@ -1264,7 +1263,7 @@ footer {
   #hero { padding: 7rem 1.2rem 3rem; }
   .section { padding: 4rem 1.2rem; }
   .projects-grid, .cert-grid, .skills-grid { grid-template-columns: 1fr; }
-  #approach { padding-bottom: 0; }
+  #roles, #approach { padding-bottom: 0; }
   .hero-stats { display: none; }
   .tl-item { grid-template-columns: 1fr; }
   .tl-item::after { display: none; }
@@ -1372,11 +1371,11 @@ footer {
   <div class="nav-logo">rkp<em>.</em>dev</div>
   <ul class="nav-links">
     <li><a href="#ai-projects">AI Projects</a></li>
-    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Research</a></li>
     <li><a href="#skills">Skills</a></li>
-    <li><a href="#experience">Experience</a></li>
+    <li><a href="#about">About</a></li>
     <li><a href="#projects">More Projects</a></li>
-    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#certifications">Certificates</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <a class="nav-cta" href="#contact">Get in Touch ↗</a>
@@ -1386,7 +1385,7 @@ footer {
 <section id="hero">
   <div class="hero-eyebrow">
     <span class="pulse-dot"></span>
-    Available for work &nbsp;·&nbsp; Bonn, Germany
+    Open to junior AI and ML roles &nbsp;·&nbsp; Bonn
   </div>
 
   <h1 class="hero-name">
@@ -1399,38 +1398,35 @@ footer {
   </div>
 
   <p class="hero-desc">
-    I turn machine learning foundations into tested, explainable AI workflows.<br>
-    My background is in systems, support, data analysis and machine learning research.<br>
-    M.Sc., TH Köln, final grade 1.7. Detecon International and CECAD Research Center. Two peer-reviewed publications.
+    I build small AI tools, test them, and say openly what they can and cannot do.<br>
+    My Master's thesis at TH Köln was about machine learning, and I have two peer-reviewed papers.
   </p>
 
   <div class="hero-tags">
-    <span class="tag tag-teal">✓ AZ-104 Certified</span>
-    <span class="tag tag-violet">✓ Terraform Associate</span>
-    <span class="tag tag-blue">✓ AZ-900 Certified</span>
-    <span class="tag tag-blue">AI · Automation</span>
-    <span class="tag tag-orange">Administration · Support</span>
-    <span class="tag tag-amber">DAAD STIBET Scholarship</span>
-    <span class="tag tag-violet">Data · ML Research</span>
-    <span class="tag tag-teal">DE B1 · EN C1</span>
+    <span class="tag tag-teal">1 · AI and language models</span>
+    <span class="tag tag-violet">2 · Machine learning</span>
+    <span class="tag tag-blue">3 · Cloud</span>
+    <span class="tag tag-amber">ML thesis 1.5</span>
+    <span class="tag tag-blue">✓ AZ-104 Certified</span>
+    <span class="tag tag-blue">✓ Terraform Associate</span>
+    <span class="tag tag-orange">EN C1 · DE B1</span>
   </div>
 
   <div class="hero-ctas">
-    <a class="btn-fill btn-fill-teal" href="#ai-projects">View featured projects</a>
+    <a class="btn-fill btn-fill-teal" href="#ai-projects">See my AI projects</a>
     <a class="btn-outline" href="https://www.linkedin.com/in/rubkp110/" target="_blank">↗ LinkedIn</a>
     <a class="btn-outline" href="https://github.com/rubak714" target="_blank">⌥ GitHub</a>
     <a class="btn-outline" href="https://scholar.google.com/citations?user=dtcxCoIAAAAJ" target="_blank">◈ Google Scholar</a>
-    <a class="btn-outline" href="https://tryhackme.com/p/Birdybird00" target="_blank">⬡ TryHackMe</a>
   </div>
 
   <div class="hero-stats">
     <div class="stat">
-      <div class="stat-n"><span class="count" data-target="3">0</span></div>
-      <div class="stat-l">Certifications</div>
-    </div>
-    <div class="stat">
       <div class="stat-n"><span class="count" data-target="2">0</span></div>
       <div class="stat-l">Publications</div>
+    </div>
+    <div class="stat">
+      <div class="stat-n"><span class="count" data-target="3">0</span></div>
+      <div class="stat-l">Cloud certificates</div>
     </div>
     <div class="stat">
       <div class="stat-n">1<span style="color:var(--text-2);font-size:1.4rem">.7</span></div>
@@ -1443,185 +1439,202 @@ footer {
 <div class="fact-bar">
   <div class="fact-bar-inner">
     <div class="fact reveal">
-      <div class="fact-label">Degree</div>
-      <div class="fact-val">M.Sc. Comm. Systems &amp; Networks</div>
-      <div class="fact-sub">TH Köln · Final grade 1.7 · Thesis 1.5</div>
+      <div class="fact-label">Machine learning</div>
+      <div class="fact-val">Thesis on repairing missing data</div>
+      <div class="fact-sub">TH Köln · Thesis 1.5 · Final grade 1.7</div>
     </div>
     <div class="fact reveal d1">
-      <div class="fact-label">Certification</div>
+      <div class="fact-label">Published</div>
+      <div class="fact-val">2 peer-reviewed papers</div>
+      <div class="fact-sub">Elsevier journal 2025 · VIMS workshop 2024</div>
+    </div>
+    <div class="fact reveal d2">
+      <div class="fact-label">Cloud certificates</div>
       <div class="fact-val">AZ-104 · Terraform Associate</div>
       <div class="fact-sub">Aug 2026 · Jun 2026 · AZ-900 May 2026</div>
     </div>
-    <div class="fact reveal d2">
+    <div class="fact reveal d3">
       <div class="fact-label">Location</div>
       <div class="fact-val">Bonn, Germany</div>
-      <div class="fact-sub">Deutsch B1 · English C1</div>
-    </div>
-    <div class="fact reveal d3">
-      <div class="fact-label">Published</div>
-      <div class="fact-val">2 peer-reviewed publications</div>
-      <div class="fact-sub">Elsevier journal 2025 · VIMS workshop 2024</div>
+      <div class="fact-sub">Can move within Germany · English C1 · Deutsch B1</div>
     </div>
   </div>
 </div>
 
-<!-- ━━━━ HOW I WORK ━━━━ -->
-<section id="approach" class="section">
+<!-- ━━━━ THE JOB I AM LOOKING FOR ━━━━ -->
+<section id="roles" class="section">
   <div class="section-inner">
     <div class="section-label reveal">
       <span class="section-num">01</span>
-      <h2 class="section-title">How I Work</h2>
+      <h2 class="section-title">The Job I Am Looking For</h2>
       <div class="section-rule"></div>
     </div>
+    <p class="ai-intro reveal">A first job or an internship in Germany. The order shows what I like most.</p>
     <div class="work-grid">
       <div class="work-card reveal">
-        <h3>Define the problem</h3>
-        <p>Who has the problem, what does it cost them, and how would we notice that it got better?</p>
-        <a href="https://github.com/rubak714/handofflens/blob/main/docs/01-problem-and-pilot.md" target="_blank">Example: a case study with a pilot</a>
+        <h3>1. AI</h3>
+        <p class="role-names">Junior AI Engineer<br>AI Engineering Intern</p>
+        <p>Tools that read, answer and show their source.</p>
       </div>
       <div class="work-card reveal d1">
-        <h3>Make a decision</h3>
-        <p>Compare the options, choose one, and write down what the choice costs.</p>
-        <a href="https://github.com/rubak714/ask-your-pdfs/tree/main/docs/adr" target="_blank">Example: six decisions</a>
+        <h3>2. Machine learning</h3>
+        <p class="role-names">Junior Machine Learning Engineer<br>Applied Science or ML Research Intern</p>
+        <p>This is closest to my thesis and my papers.</p>
       </div>
       <div class="work-card reveal d2">
-        <h3>Test the behavior</h3>
-        <p>Measure on examples the system has not seen, and read the wrong answers too.</p>
-        <a href="https://github.com/rubak714/ask-your-pdfs/blob/main/docs/incident-reports/04-the-flattering-exam.md" target="_blank">Example: a test that was too kind</a>
+        <h3>3. Cloud and AI</h3>
+        <p class="role-names">Junior Cloud and AI Engineer<br>Junior MLOps Engineer</p>
+        <p>Bringing AI tools into the cloud and watching them.</p>
       </div>
       <div class="work-card reveal d3">
-        <h3>Explain the trade-offs</h3>
-        <p>Say what does not work yet, and what real use would still need.</p>
-        <a href="https://github.com/rubak714/spam-detector-api/blob/main/docs/LIMITATIONS.md" target="_blank">Example: a list of limits</a>
+        <h3>4. Software</h3>
+        <p class="role-names">Software Engineering Intern</p>
+        <p>Best in a team that works with AI.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ━━━━ FEATURED AI PROJECTS ━━━━ -->
+<!-- ━━━━ AI AND MACHINE LEARNING PROJECTS ━━━━ -->
 <section id="ai-projects" class="section">
   <div class="section-inner">
     <div class="section-label reveal">
       <span class="section-num">02</span>
-      <h2 class="section-title">Featured AI Projects</h2>
+      <h2 class="section-title">AI and Machine Learning Projects</h2>
       <div class="section-rule"></div>
     </div>
-    <p class="ai-intro reveal">Working prototypes and labs, each with its measured result and its most important limit. None of them has been used in a company.</p>
+    <p class="ai-intro reveal">First AI, then machine learning. Every card says what came out and what does not work yet. They are learning projects, and no company uses them.</p>
     <div class="projects-grid">
       <article class="proj-card ai-card reveal">
         <img src="img/ask-your-pdfs.webp" width="960" height="600" loading="lazy" alt="A question about heating costs, the answer with its source, and the scanned page with the matching sentence marked in yellow"/>
         <div class="ai-body">
-          <span class="proj-status" style="color:var(--teal)">Prototype · RAG</span>
+          <span class="proj-status" style="color:var(--teal)">AI · Answers from documents</span>
           <h3 class="proj-name">Ask Your PDFs</h3>
-          <p class="proj-desc">Answers questions about your own PDF files with a local language model, and marks the sentence that proves the answer. No file leaves the computer.</p>
+          <p class="proj-desc">You ask a question about your own files. It answers and marks the exact sentence. No file leaves your computer.</p>
           <dl class="ai-facts">
-            <dt>Result</dt><dd>26 of 30 test questions about a 1,125-page manual answered correctly. It said no to all 8 questions that the manual does not answer.</dd>
-            <dt>Limit</dt><dd>A small test. An order hidden in a PDF can still change an answer.</dd>
+            <dt>Who it helps</dt><dd>People who search in long manuals, contracts or scans.</dd>
+            <dt>Result</dt><dd>26 of 30 test questions answered correctly. It said no to all 8 questions without an answer in the file.</dd>
+            <dt>Limit</dt><dd>A small test. A trick hidden in a file can still change an answer.</dd>
           </dl>
           <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">Ollama</span><span class="proj-tag">Chroma</span><span class="proj-tag">SQLite</span><span class="proj-tag">FastAPI</span></div>
-          <div class="ai-links"><a href="https://github.com/rubak714/ask-your-pdfs" target="_blank">Repository</a><a href="https://github.com/rubak714/ask-your-pdfs/blob/main/docs/results.md" target="_blank">Results</a><a href="https://github.com/rubak714/ask-your-pdfs/blob/main/docs/AI_ASSISTANCE.md" target="_blank">Who did what</a></div>
+          <div class="ai-links"><a href="https://github.com/rubak714/ask-your-pdfs" target="_blank">Project</a><a href="https://github.com/rubak714/ask-your-pdfs/blob/main/docs/AI_ASSISTANCE.md" target="_blank">Who did what</a></div>
         </div>
       </article>
       <article class="proj-card ai-card reveal d1">
-        <img src="img/handofflens.webp" width="960" height="600" loading="lazy" alt="Dashboard with 18,856 handoffs between teams and a chart that shows how few cases cause most of the waiting"/>
+        <img src="img/opslens-mcp-incident-copilot.webp" width="960" height="600" loading="lazy" alt="The screen shows which tools the AI used, what it saw and which cause it suggests"/>
         <div class="ai-body">
-          <span class="proj-status" style="color:var(--blue)">Prototype · Operations</span>
-          <h3 class="proj-name">HandoffLens</h3>
-          <p class="proj-desc">Finds the cases that get stuck between two teams, and writes a one-page weekly brief: what to decide, who owns it, and how to measure it.</p>
+          <span class="proj-status" style="color:var(--teal)">AI · Agent with tools</span>
+          <h3 class="proj-name">OpsLens</h3>
+          <p class="proj-desc">A computer service breaks. A small AI looks for the reason. It may only look, and never touch anything.</p>
           <dl class="ai-facts">
-            <dt>Result</dt><dd>In 24,644 real, anonymous IT cases, 5% of the handoffs hold 65% of all the waiting.</dd>
-            <dt>Limit</dt><dd>Public data from 2016. The recommendations have not been tried in a company.</dd>
+            <dt>Who it helps</dt><dd>IT teams that get a call and have to find the reason fast.</dd>
+            <dt>Result</dt><dd>Right cause in 17 of 20 invented cases. Four simple rules got 13.</dd>
+            <dt>Limit</dt><dd>Too few cases to be sure. Two safety checks are still open, and they are my part.</dd>
           </dl>
-          <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">pandas</span><span class="proj-tag">Streamlit</span><span class="proj-tag">Process Analysis</span></div>
-          <div class="ai-links"><a href="https://github.com/rubak714/handofflens" target="_blank">Repository</a><a href="https://github.com/rubak714/handofflens/blob/main/docs/05-evaluation.md" target="_blank">Evaluation</a><a href="https://github.com/rubak714/handofflens/blob/main/docs/AI_ASSISTANCE.md" target="_blank">Who did what</a></div>
+          <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">MCP</span><span class="proj-tag">AI agent</span><span class="proj-tag">Ollama</span><span class="proj-tag">Docker</span></div>
+          <div class="ai-links"><a href="https://github.com/rubak714/opslens-mcp-incident-copilot" target="_blank">Project</a><a href="https://github.com/rubak714/opslens-mcp-incident-copilot/blob/main/docs/AI_ASSISTANCE.md" target="_blank">Who did what</a></div>
         </div>
       </article>
       <article class="proj-card ai-card reveal d2">
-        <img src="img/spam-detector-api.webp" width="960" height="600" loading="lazy" alt="A parcel message called spam with 99.8% probability, and the suspicious words marked in red"/>
+        <img src="img/wardmatch.webp" width="960" height="600" loading="lazy" alt="A short order line, its marked details and the products that fit"/>
         <div class="ai-body">
-          <span class="proj-status" style="color:var(--rose)">Prototype · Explainable ML</span>
-          <h3 class="proj-name">Spam Detector API</h3>
-          <p class="proj-desc">Decides whether a text message is a scam and shows which words led to the verdict. An API with three web pages, in one container.</p>
+          <span class="proj-status" style="color:var(--teal)">AI · Agent and rules</span>
+          <h3 class="proj-name">WardMatch</h3>
+          <p class="proj-desc">A nurse writes a messy order. It finds the right product in five price lists, or it asks a question.</p>
           <dl class="ai-facts">
-            <dt>Result</dt><dd>Catches 90% of 2,859 reported modern scams, up from 47% with the old data alone. It flags 6 of 901 real personal messages by mistake.</dd>
-            <dt>Limit</dt><dd>English only. The modern bank and delivery notices are generated, not real.</dd>
+            <dt>Who it helps</dt><dd>Hospitals, where a product that is almost right is wrong.</dd>
+            <dt>Result</dt><dd>Rules alone: 66 of 73 right, 1 wrong. With AI: 70 right, 3 wrong. So a person checks what the AI read.</dd>
+            <dt>Limit</dt><dd>Invented price lists. Real texts were much harder.</dd>
           </dl>
-          <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">FastAPI</span><span class="proj-tag">Docker</span></div>
-          <div class="ai-links"><a href="https://github.com/rubak714/spam-detector-api" target="_blank">Repository</a><a href="https://github.com/rubak714/spam-detector-api/blob/main/docs/experiments.md" target="_blank">Experiments</a><a href="https://github.com/rubak714/spam-detector-api/blob/main/docs/AI_ASSISTANCE.md" target="_blank">Who did what</a></div>
+          <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">TypeScript</span><span class="proj-tag">React</span><span class="proj-tag">FastAPI</span><span class="proj-tag">Ollama</span></div>
+          <div class="ai-links"><a href="https://github.com/rubak714/wardmatch" target="_blank">Project</a><a href="https://github.com/rubak714/wardmatch/blob/main/docs/AI_ASSISTANCE.md" target="_blank">Who did what</a></div>
         </div>
       </article>
       <article class="proj-card ai-card reveal">
-        <img src="img/invoice-review-desk.webp" width="960" height="600" loading="lazy" alt="An invoice of 1,275 euros is compared with an order of 1,250 euros and marked as needs review"/>
+        <img src="img/aislerank.webp" width="960" height="600" loading="lazy" alt="Two searches, and which products each search method puts first"/>
         <div class="ai-body">
-          <span class="proj-status" style="color:var(--amber)">Prototype · Automation</span>
-          <h3 class="proj-name">Invoice Review Desk</h3>
-          <p class="proj-desc">Compares invoices with purchase orders, explains each difference and leaves the decision to a person. Clear rules, no AI model.</p>
+          <span class="proj-status" style="color:var(--rose)">Machine learning · Still being built</span>
+          <h3 class="proj-name">AisleRank</h3>
+          <p class="proj-desc">You search in a shop. Which product should come first? Two ways of searching compete on real searches.</p>
           <dl class="ai-facts">
-            <dt>Result</dt><dd>Six kinds of mismatch are explained, 140 automated tests pass, and the decision history cannot be edited in the app.</dd>
-            <dt>Limit</dt><dd>Invented invoices, no login, and no real office has used it.</dd>
+            <dt>Who it helps</dt><dd>Shops, and customers who do not want to scroll.</dd>
+            <dt>Result</dt><dd>AI search scored 0.713, simple word search 0.706. That can be luck, and the page says so.</dd>
+            <dt>Limit</dt><dd>Only the first of four steps is finished.</dd>
           </dl>
-          <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">Flask</span><span class="proj-tag">SQLite</span><span class="proj-tag">Human Review</span></div>
-          <div class="ai-links"><a href="https://github.com/rubak714/invoice-review-desk" target="_blank">Repository</a><a href="https://rubak714.github.io/invoice-review-desk/" target="_blank">Browser demo</a><a href="https://github.com/rubak714/invoice-review-desk/blob/main/docs/how-this-was-built.md" target="_blank">Who did what</a></div>
+          <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">ONNX</span><span class="proj-tag">Embeddings</span><span class="proj-tag">BM25</span></div>
+          <div class="ai-links"><a href="https://github.com/rubak714/aislerank" target="_blank">Project</a></div>
         </div>
       </article>
       <article class="proj-card ai-card reveal d1">
-        <img src="img/azure-mlops-llmops-platform.webp" width="960" height="600" loading="lazy" alt="The MLflow page with the training runs of the lab"/>
+        <img src="img/spam-detector-api.webp" width="960" height="600" loading="lazy" alt="A parcel message called spam with 99.8% probability, and the suspicious words marked in red"/>
         <div class="ai-body">
-          <span class="proj-status" style="color:var(--violet)">Lab · MLOps and LLMOps</span>
-          <h3 class="proj-name">Azure MLOps &amp; LLMOps</h3>
-          <p class="proj-desc">Tracks training runs, versions prompts and checks for data drift. A model or prompt moves on only if it passes a threshold.</p>
+          <span class="proj-status" style="color:var(--rose)">Machine learning · Text</span>
+          <h3 class="proj-name">Spam Detector</h3>
+          <p class="proj-desc">Is this text message a trick? It gives an answer and shows the words that gave it away.</p>
           <dl class="ai-facts">
-            <dt>Result</dt><dd>The usual text score ranked the worst of four prompts first, so the lab combines four measures instead.</dd>
-            <dt>Limit</dt><dd>Small sample data, and an offline stand-in for the language model.</dd>
+            <dt>Who it helps</dt><dd>Anybody who gets a fake parcel message.</dd>
+            <dt>Result</dt><dd>Finds 90% of 2,859 reported scams. Wrongly flags 6 of 901 real personal messages.</dd>
+            <dt>Limit</dt><dd>English only. The modern bank messages are generated, not real.</dd>
           </dl>
-          <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">MLflow</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">GitHub Actions</span></div>
-          <div class="ai-links"><a href="https://github.com/rubak714/azure-mlops-llmops-platform" target="_blank">Repository</a><a href="https://github.com/rubak714/azure-mlops-llmops-platform/blob/main/docs/errors_and_fixes.md" target="_blank">Errors and fixes</a></div>
+          <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">FastAPI</span><span class="proj-tag">Docker</span></div>
+          <div class="ai-links"><a href="https://github.com/rubak714/spam-detector-api" target="_blank">Project</a><a href="https://github.com/rubak714/spam-detector-api/blob/main/docs/AI_ASSISTANCE.md" target="_blank">Who did what</a></div>
         </div>
       </article>
-      <article class="proj-card next-card reveal d2">
-        <span class="proj-status" style="color:var(--text-2)">In progress</span>
-        <h3 class="proj-name">What comes next</h3>
-        <ul class="next-list">
-          <li><strong>LunchLever</strong>An AI workflow for sales enquiries: qualify a request, suggest an offer, and let a person approve it.</li>
-          <li><strong>OpsLens</strong>An assistant that investigates invented IT incidents with read-only tools (MCP) and has to show its evidence.</li>
-        </ul>
-        <p class="proj-desc">Not finished yet. The links follow when there is something to try.</p>
+      <article class="proj-card ai-card reveal d2">
+        <img src="img/azure-mlops-llmops-platform.webp" width="960" height="600" loading="lazy" alt="The MLflow page with the training runs of the lab"/>
+        <div class="ai-body">
+          <span class="proj-status" style="color:var(--rose)">Machine learning · MLOps</span>
+          <h3 class="proj-name">MLOps and LLMOps Lab</h3>
+          <p class="proj-desc">A gate for AI models. Only a model or prompt that passes its test may go on.</p>
+          <dl class="ai-facts">
+            <dt>Who it helps</dt><dd>Teams that change their models often and do not want surprises.</dd>
+            <dt>Result</dt><dd>The usual score picked the worst of four prompts. Four scores together did better.</dd>
+            <dt>Limit</dt><dd>Small sample data, and a stand-in for the language model.</dd>
+          </dl>
+          <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">MLflow</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">GitHub Actions</span></div>
+          <div class="ai-links"><a href="https://github.com/rubak714/azure-mlops-llmops-platform" target="_blank">Project</a></div>
+        </div>
       </article>
     </div>
-    <p class="ai-note reveal"><strong>Built with AI, and open about it.</strong> I set the goals and the rules for these projects. For the four prototypes, the AI assistant Claude wrote the code and the first version of the documents, and ChatGPT made the first demo of the invoice desk. In the MLOps lab, Claude Code helped with the prompt and drift parts. Each repository says who did what, and where my own review is still open.</p>
+    <p class="ai-note reveal"><strong>Built with AI, and honest about it.</strong> I set the goals and the rules for these projects. For five of the six, the AI assistant Claude wrote most of the code. It also did for LunchLever, RecallRoute, HandoffLens and Invoice Review Desk further down. ChatGPT made the first demo of the invoice desk. In the MLOps lab, Claude helped with the prompt and drift parts. Each of these projects says who did what, and which parts I still have to write or review myself.</p>
   </div>
 </section>
 
-<!-- ━━━━ ABOUT ━━━━ -->
-<section id="about" class="section section-alt">
+<!-- ━━━━ RESEARCH AND EXPERIENCE ━━━━ -->
+<section id="experience" class="section section-alt">
   <div class="section-inner">
     <div class="section-label reveal">
       <span class="section-num">03</span>
-      <h2 class="section-title">About</h2>
+      <h2 class="section-title">Research and Experience</h2>
       <div class="section-rule"></div>
     </div>
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p class="about-lead">Every working system raises three questions. Is it running? What is the data telling us? Can we trust the model? I have learned to answer all three.</p>
-        <p>I am an M.Sc. graduate in Communication Systems and Networks (TH Köln, final grade 1.7). My profile joins four fields that are usually kept apart: <strong>IT administration</strong>, <strong>user support</strong>, <strong>data analysis</strong> and <strong>machine learning research</strong>. They did not arrive by accident. Each one grew out of the one before.</p>
-        <p>It started with networks and systems in my degree. At <strong>Detecon International (Deutsche Telekom)</strong> I learned how infrastructure is automated: a Kubernetes network automation lab, Terraform across three clouds, Python test automation. At the <strong>CECAD Research Center (University of Cologne)</strong> I moved closer to the data. I annotated microscopy images, helped build the interface of an AI image-analysis tool and became second author of the <a href="https://doi.org/10.1016/j.bspc.2025.107762" target="_blank">journal article</a>. In my thesis (grade 1.5) the data became the subject itself: health survey records with gaps, seven methods to repair them, and one strict rule, that test data never leaks into training.</p>
-        <ul class="about-list">
-          <li><strong>Administration.</strong> Users, groups, access, servers, networks and backups on Windows Server, Linux, Active Directory and Azure. Certified Azure Administrator Associate.</li>
-          <li><strong>Support.</strong> A ticket followed from the first report to the closed case, patient troubleshooting, and notes that let the next person start where I stopped.</li>
-          <li><strong>Data.</strong> Collecting, cleaning and analysing data with Python and SQL, finding what is missing, and presenting results that stand up to questions.</li>
-          <li><strong>Research.</strong> Designing experiments, comparing methods on equal terms and writing them up. Two peer-reviewed publications.</li>
-          <li><strong>Combined.</strong> Terraform and CI/CD for the infrastructure, pipelines for data and models, AI agents in my daily work. This is where CloudOps, MLOps and LLMOps meet.</li>
-        </ul>
-        <h3 class="about-sub">Why the combination matters</h3>
-        <p>An administrator who understands data sees the pattern behind the tickets that keep coming back. A data analyst who understands infrastructure knows where the numbers come from and why they can be wrong. A researcher who has done support explains results in words people can use.</p>
-        <p>I bring these together in one person, and I write everything down on the way.</p>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-date">Sep 2020 – Jul 2025</div>
+        <div class="tl-body">
+          <div class="tl-org">TH Köln</div>
+          <div class="tl-role">M.Sc. Communication Systems and Networks</div>
+          <div class="tl-desc">My thesis was about machine learning. Health surveys often have gaps, because people skip questions. I compared seven ways to fill these gaps, from simple statistics to autoencoders and the generative models GAIN and VAE. The test data never leaked into the training, so the comparison is fair. The project before it became a <a href="https://doi.org/10.57684/COS-1240" target="_blank">first-author workshop paper</a>. Thesis grade 1.5, final grade 1.7, DAAD STIBET scholarship.</div>
+          <div class="tl-chips"><span class="tl-chip">Machine Learning</span><span class="tl-chip">Data Analysis</span><span class="tl-chip">GAIN · VAE</span><span class="tl-chip">TensorFlow</span><span class="tl-chip">Python</span><span class="tl-chip">Next Generation Networks</span><span class="tl-chip">Cloud Computing</span><span class="tl-chip">Cybersecurity</span><span class="tl-chip">Final grade 1.7</span><span class="tl-chip">Thesis 1.5</span></div>
+        </div>
       </div>
-      <div class="about-cards reveal d1">
-        <div class="info-card" style="--card-accent:var(--teal);--card-shadow:rgba(62,207,178,0.15);--card-glow:linear-gradient(90deg,rgba(62,207,178,0.04),transparent)"><span class="info-key">Location</span><span class="info-val">Bonn, Germany</span><span class="info-dot" style="background:var(--teal)"></span></div>
-        <div class="info-card" style="--card-accent:var(--amber);--card-shadow:rgba(245,197,24,0.15);--card-glow:linear-gradient(90deg,rgba(245,197,24,0.04),transparent)"><span class="info-key">German</span><span class="info-val">B1 → B2</span><span class="info-dot" style="background:var(--amber)"></span></div>
-        <div class="info-card" style="--card-accent:var(--ice);--card-shadow:rgba(142,200,240,0.15);--card-glow:linear-gradient(90deg,rgba(142,200,240,0.04),transparent)"><span class="info-key">English</span><span class="info-val">C1</span><span class="info-dot" style="background:var(--ice)"></span></div>
-        <div class="info-card" style="--card-accent:var(--violet);--card-shadow:rgba(167,139,250,0.15);--card-glow:linear-gradient(90deg,rgba(167,139,250,0.04),transparent)"><span class="info-key">Relocation</span><span class="info-val">Within Germany</span><span class="info-dot" style="background:var(--violet)"></span></div>
-        <div class="info-card" style="--card-accent:var(--teal);--card-shadow:rgba(62,207,178,0.2);--card-glow:linear-gradient(90deg,rgba(62,207,178,0.07),transparent)"><span class="info-key">Status</span><span class="info-val">Open to Work</span><span class="info-dot" style="background:var(--teal);box-shadow:0 0 8px rgba(62,207,178,0.6)"></span></div>
+      <div class="tl-item reveal d1">
+        <div class="tl-date">Sep 2023 – Feb 2024</div>
+        <div class="tl-body">
+          <div class="tl-org">CECAD Research Center · University of Cologne</div>
+          <div class="tl-role">Research Intern</div>
+          <div class="tl-desc">I marked mitochondria, tiny parts of cells, in microscope pictures, so that an AI could learn to find them. I also helped to build the Python window that people use to run the tool. Second author of the <a href="https://doi.org/10.1016/j.bspc.2025.107762" target="_blank">MitoSkel article</a> (Elsevier, 2025).</div>
+          <div class="tl-chips"><span class="tl-chip">Python</span><span class="tl-chip">Pandas</span><span class="tl-chip">Image Annotation</span><span class="tl-chip">GUI Development</span><span class="tl-chip">OpenCV</span><span class="tl-chip">scikit-image</span><span class="tl-chip">Elsevier 2025</span></div>
+        </div>
+      </div>
+      <div class="tl-item reveal d2">
+        <div class="tl-date">Sep 2022 – Mar 2023</div>
+        <div class="tl-body">
+          <div class="tl-org">Detecon International · Deutsche Telekom Group</div>
+          <div class="tl-role">Internship</div>
+          <div class="tl-desc">Kubernetes tasks in a network automation lab, as part of an AI and MLOps topic. Automatic tests in Python, and Terraform for Google Cloud, AWS and Azure, with one task that I started myself.</div>
+          <div class="tl-chips"><span class="tl-chip">Kubernetes</span><span class="tl-chip">Terraform</span><span class="tl-chip">Python</span><span class="tl-chip">GCP</span><span class="tl-chip">AWS</span><span class="tl-chip">Azure</span><span class="tl-chip">Network Automation</span></div>
+        </div>
       </div>
     </div>
   </div>
@@ -1635,204 +1648,214 @@ footer {
       <h2 class="section-title">Skills</h2>
       <div class="section-rule"></div>
     </div>
+    <p class="ai-intro reveal">In the order in which I want to use them at work.</p>
     <div class="skills-grid">
-      <div class="skill-card reveal" style="--skill-color:var(--ice);--skill-bg:rgba(142,200,240,0.08);--skill-border:rgba(142,200,240,0.18)">
-        <div class="sk-header"><div class="sk-icon">🔑</div><div class="sk-title">Identity and Directory</div></div>
-        <div class="sk-tags">
-          <span class="sk-tag">Active Directory DS</span><span class="sk-tag">Azure AD / Entra ID</span>
-          <span class="sk-tag">Azure AD Connect</span><span class="sk-tag">GPO</span>
-          <span class="sk-tag">OU Design</span><span class="sk-tag">RBAC</span>
-          <span class="sk-tag">LDAP</span><span class="sk-tag">SSO · MFA · PIM</span>
-          <span class="sk-tag">Conditional Access</span>
-        </div>
-      </div>
-      <div class="skill-card reveal d1" style="--skill-color:var(--blue);--skill-bg:rgba(77,157,224,0.08);--skill-border:rgba(77,157,224,0.18)">
-        <div class="sk-header"><div class="sk-icon">☁️</div><div class="sk-title">Cloud and IaC</div></div>
-        <div class="sk-tags">
-          <span class="sk-tag">Azure</span><span class="sk-tag">AWS</span><span class="sk-tag">GCP</span>
-          <span class="sk-tag">Terraform</span><span class="sk-tag">Bicep</span>
-          <span class="sk-tag">Ansible</span><span class="sk-tag">Helm</span><span class="sk-tag">ArgoCD</span>
-          <span class="sk-tag">Docker</span><span class="sk-tag">Kubernetes (AKS)</span>
-        </div>
-      </div>
-      <div class="skill-card reveal d2" style="--skill-color:var(--rose);--skill-bg:rgba(224,124,157,0.08);--skill-border:rgba(224,124,157,0.18)">
-        <div class="sk-header"><div class="sk-icon">🤖</div><div class="sk-title">Data, ML and AI</div></div>
-        <div class="sk-tags">
-          <span class="sk-tag">TensorFlow</span><span class="sk-tag">PyTorch</span>
-          <span class="sk-tag">Data Analysis</span><span class="sk-tag">Pandas · NumPy</span>
-          <span class="sk-tag">SQL</span><span class="sk-tag">scikit-learn</span>
-          <span class="sk-tag">GAIN · VAEs</span><span class="sk-tag">Autoencoders</span>
-          <span class="sk-tag">Computer Vision</span><span class="sk-tag">MLflow</span>
-          <span class="sk-tag">Model Evaluation</span><span class="sk-tag">MLOps · LLMOps</span>
-          <span class="sk-tag">AI Agents · MCP</span>
-        </div>
-      </div>
       <div class="skill-card reveal" style="--skill-color:var(--teal);--skill-bg:rgba(62,207,178,0.08);--skill-border:rgba(62,207,178,0.18)">
-        <div class="sk-header"><div class="sk-icon">🖥️</div><div class="sk-title">Systems and Networking</div></div>
+        <div class="sk-header"><div class="sk-icon">🤖</div><div class="sk-title">1. AI and Language Models</div></div>
+        <p class="sk-note">Used in my projects, together with an AI assistant</p>
         <div class="sk-tags">
-          <span class="sk-tag">Linux (RHEL · Ubuntu)</span><span class="sk-tag">Windows Server</span>
-          <span class="sk-tag">PowerShell · Bash</span><span class="sk-tag">DNS · DHCP</span>
-          <span class="sk-tag">VPN</span><span class="sk-tag">Cisco IOS</span>
-          <span class="sk-tag">TCP/IP · VLANs</span><span class="sk-tag">Wireshark</span>
+          <span class="sk-tag">Answers from documents (RAG)</span><span class="sk-tag">AI agents</span><span class="sk-tag">MCP</span><span class="sk-tag">Prompt versioning</span><span class="sk-tag">LLM evaluation</span><span class="sk-tag">Embeddings</span><span class="sk-tag">Ollama</span><span class="sk-tag">Chroma</span>
         </div>
       </div>
-      <div class="skill-card reveal d1" style="--skill-color:var(--orange);--skill-bg:rgba(240,147,90,0.08);--skill-border:rgba(240,147,90,0.18)">
-        <div class="sk-header"><div class="sk-icon">🔐</div><div class="sk-title">Security and Observability</div></div>
+      <div class="skill-card reveal d1" style="--skill-color:var(--rose);--skill-bg:rgba(224,124,157,0.08);--skill-border:rgba(224,124,157,0.18)">
+        <div class="sk-header"><div class="sk-icon">🧪</div><div class="sk-title">2. Machine Learning</div></div>
+        <p class="sk-note">From my thesis, my research internship and courses</p>
         <div class="sk-tags">
-          <span class="sk-tag">Splunk</span><span class="sk-tag">Microsoft Sentinel</span>
-          <span class="sk-tag">Elastic SIEM</span><span class="sk-tag">Defender</span>
-          <span class="sk-tag">Grafana</span><span class="sk-tag">Prometheus</span>
-          <span class="sk-tag">ELK Stack</span><span class="sk-tag">Datadog</span>
+          <span class="sk-tag">scikit-learn</span><span class="sk-tag">TensorFlow</span><span class="sk-tag">PyTorch</span><span class="sk-tag">Autoencoders</span><span class="sk-tag">GAIN · VAE</span><span class="sk-tag">Model evaluation</span><span class="sk-tag">Computer vision</span><span class="sk-tag">MLflow</span>
         </div>
       </div>
       <div class="skill-card reveal d2" style="--skill-color:var(--violet);--skill-bg:rgba(167,139,250,0.08);--skill-border:rgba(167,139,250,0.18)">
-        <div class="sk-header"><div class="sk-icon">📦</div><div class="sk-title">Microsoft 365 and Scripting</div></div>
+        <div class="sk-header"><div class="sk-icon">📊</div><div class="sk-title">3. Data and Software</div></div>
+        <p class="sk-note">Web tools (FastAPI, Flask, Streamlit) built with an AI assistant</p>
         <div class="sk-tags">
-          <span class="sk-tag">Exchange Online</span><span class="sk-tag">Intune</span>
-          <span class="sk-tag">Teams · SharePoint</span><span class="sk-tag">Python</span>
-          <span class="sk-tag">PowerShell</span><span class="sk-tag">Bash · Go</span>
-          <span class="sk-tag">GitHub Actions</span><span class="sk-tag">CI/CD</span>
+          <span class="sk-tag">Python</span><span class="sk-tag">Pandas · NumPy</span><span class="sk-tag">SQL</span><span class="sk-tag">FastAPI</span><span class="sk-tag">Flask</span><span class="sk-tag">Streamlit</span><span class="sk-tag">pytest</span>
+        </div>
+      </div>
+      <div class="skill-card reveal" style="--skill-color:var(--blue);--skill-bg:rgba(77,157,224,0.08);--skill-border:rgba(77,157,224,0.18)">
+        <div class="sk-header"><div class="sk-icon">☁️</div><div class="sk-title">4. Cloud</div></div>
+        <p class="sk-note">Certified in Azure and Terraform</p>
+        <div class="sk-tags">
+          <span class="sk-tag">Azure</span><span class="sk-tag">Terraform</span><span class="sk-tag">AWS</span><span class="sk-tag">Google Cloud</span><span class="sk-tag">Bicep</span><span class="sk-tag">Ansible</span><span class="sk-tag">Docker</span><span class="sk-tag">Kubernetes</span><span class="sk-tag">Helm</span>
+        </div>
+      </div>
+      <div class="skill-card reveal d1" style="--skill-color:var(--orange);--skill-bg:rgba(240,147,90,0.08);--skill-border:rgba(240,147,90,0.18)">
+        <div class="sk-header"><div class="sk-icon">⚙️</div><div class="sk-title">5. Automation and Monitoring</div></div>
+        <p class="sk-note">So that nothing has to be done twice</p>
+        <div class="sk-tags">
+          <span class="sk-tag">GitHub Actions</span><span class="sk-tag">CI/CD</span><span class="sk-tag">Jenkins</span><span class="sk-tag">GitLab CI</span><span class="sk-tag">Grafana</span><span class="sk-tag">Prometheus</span><span class="sk-tag">ELK Stack</span><span class="sk-tag">Datadog</span><span class="sk-tag">Splunk</span>
+        </div>
+      </div>
+      <div class="skill-card reveal d2" style="--skill-color:var(--ice);--skill-bg:rgba(142,200,240,0.08);--skill-border:rgba(142,200,240,0.18)">
+        <div class="sk-header"><div class="sk-icon">🖥️</div><div class="sk-title">6. Also Learned: Systems and Networks</div></div>
+        <p class="sk-note">Helps when an AI tool has to run in a real company</p>
+        <div class="sk-tags">
+          <span class="sk-tag">Linux</span><span class="sk-tag">Windows Server</span><span class="sk-tag">Active Directory</span><span class="sk-tag">Entra ID</span><span class="sk-tag">Microsoft 365</span><span class="sk-tag">PowerShell · Bash</span><span class="sk-tag">TCP/IP · VLANs</span><span class="sk-tag">Cisco IOS</span><span class="sk-tag">Wireshark</span><span class="sk-tag">Microsoft Sentinel</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ━━━━ EXPERIENCE ━━━━ -->
-<section id="experience" class="section section-alt">
+<!-- ━━━━ ABOUT ME ━━━━ -->
+<section id="about" class="section section-alt">
   <div class="section-inner">
     <div class="section-label reveal">
       <span class="section-num">05</span>
-      <h2 class="section-title">Experience and Research</h2>
+      <h2 class="section-title">About Me</h2>
       <div class="section-rule"></div>
     </div>
-    <div class="timeline">
-      <div class="tl-item reveal">
-        <div class="tl-date">Sep 2020 – Jul 2025</div>
-        <div class="tl-body">
-          <div class="tl-org">TH Köln</div>
-          <div class="tl-role">M.Sc. Communication Systems and Networks</div>
-          <div class="tl-desc">Final grade 1.7, thesis grade 1.5, DAAD STIBET scholarship. For the thesis I prepared and analysed Demographic and Health Surveys data and tested how well seven methods fill in missing values, from statistical imputation to the generative models GAIN and VAE. Survey-disjoint cross-validation kept the comparison free of data leakage. The research project before it became a <a href="https://doi.org/10.57684/COS-1240" target="_blank">first-author workshop paper</a>. Coursework covered networks, cloud computing, cybersecurity, software development and machine learning.</div>
-          <div class="tl-chips"><span class="tl-chip">Data Analysis</span><span class="tl-chip">Machine Learning</span><span class="tl-chip">GAIN · VAE</span><span class="tl-chip">TensorFlow</span><span class="tl-chip">Python</span><span class="tl-chip">Next Generation Networks</span><span class="tl-chip">Cloud Computing</span><span class="tl-chip">Cybersecurity</span><span class="tl-chip">Final grade 1.7</span><span class="tl-chip">Thesis 1.5</span></div>
-        </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="about-lead">A computer gives an answer. Then I ask: "Is that really true?"</p>
+        <p>In my <strong>thesis at TH Köln</strong> I repaired data with gaps and checked which method came closest to the truth. At the <strong>CECAD Research Center</strong> I helped with an AI tool that finds tiny parts of cells in microscope pictures.</p>
+        <p>My degree was also about networks, and at <strong>Detecon</strong> I worked with cloud and automation. This still helps me today, because an AI tool also has to run somewhere.</p>
+        <h3 class="about-sub">How I explain my work to a 10-year-old</h3>
+        <ul class="about-list">
+          <li><strong>What do you do?</strong><br>I teach computers with examples. You learned what a dog is by seeing many dogs. A computer can learn like that too.</li>
+          <li><strong>Is the computer always right?</strong><br>No! So I give it a test, like at school. Then I look at its mistakes.</li>
+          <li><strong>And if it does not know the answer?</strong><br>Then it should say "I don't know". That is much better than making something up.</li>
+          <li><strong>What did you do at university?</strong><br>Think of a puzzle with missing pieces. I tried seven ways to guess the missing pieces, and checked which guesses came closest.</li>
+        </ul>
       </div>
-      <div class="tl-item reveal d1">
-        <div class="tl-date">Sep 2023 – Feb 2024</div>
-        <div class="tl-body">
-          <div class="tl-org">CECAD Research Center · University of Cologne</div>
-          <div class="tl-role">Research Intern</div>
-          <div class="tl-desc">Prepared and annotated microscopy image data and helped build a Python interface (Tkinter, Pandas, scikit-image, OpenCV) for an AI tool that segments mitochondria. Second author of the resulting journal article (<a href="https://doi.org/10.1016/j.bspc.2025.107762" target="_blank">Elsevier, 2025</a>).</div>
-          <div class="tl-chips"><span class="tl-chip">Python</span><span class="tl-chip">Pandas</span><span class="tl-chip">Image Annotation</span><span class="tl-chip">GUI Development</span><span class="tl-chip">OpenCV</span><span class="tl-chip">scikit-image</span><span class="tl-chip">Elsevier 2025</span></div>
-        </div>
-      </div>
-      <div class="tl-item reveal d2">
-        <div class="tl-date">Sep 2022 – Mar 2023</div>
-        <div class="tl-body">
-          <div class="tl-org">Detecon International · Deutsche Telekom Group</div>
-          <div class="tl-role">Internship</div>
-          <div class="tl-desc">Worked in a network automation lab on Kubernetes tasks (AI/MLOps epic), on Python test automation, and on Terraform for GCP, AWS and Azure, including one Terraform task I started on my own initiative.</div>
-          <div class="tl-chips"><span class="tl-chip">Kubernetes</span><span class="tl-chip">Terraform</span><span class="tl-chip">Python</span><span class="tl-chip">GCP</span><span class="tl-chip">AWS</span><span class="tl-chip">Azure</span><span class="tl-chip">Network Automation</span></div>
-        </div>
+      <div class="about-cards reveal d1">
+        <div class="info-card" style="--card-accent:var(--teal);--card-shadow:rgba(62,207,178,0.15);--card-glow:linear-gradient(90deg,rgba(62,207,178,0.04),transparent)"><span class="info-key">Location</span><span class="info-val">Bonn, Germany</span><span class="info-dot" style="background:var(--teal)"></span></div>
+        <div class="info-card" style="--card-accent:var(--amber);--card-shadow:rgba(245,197,24,0.15);--card-glow:linear-gradient(90deg,rgba(245,197,24,0.04),transparent)"><span class="info-key">German</span><span class="info-val">B1 → B2</span><span class="info-dot" style="background:var(--amber)"></span></div>
+        <div class="info-card" style="--card-accent:var(--ice);--card-shadow:rgba(142,200,240,0.15);--card-glow:linear-gradient(90deg,rgba(142,200,240,0.04),transparent)"><span class="info-key">English</span><span class="info-val">C1</span><span class="info-dot" style="background:var(--ice)"></span></div>
+        <div class="info-card" style="--card-accent:var(--violet);--card-shadow:rgba(167,139,250,0.15);--card-glow:linear-gradient(90deg,rgba(167,139,250,0.04),transparent)"><span class="info-key">Relocation</span><span class="info-val">Within Germany</span><span class="info-dot" style="background:var(--violet)"></span></div>
+        <div class="info-card" style="--card-accent:var(--teal);--card-shadow:rgba(62,207,178,0.2);--card-glow:linear-gradient(90deg,rgba(62,207,178,0.07),transparent)"><span class="info-key">Status</span><span class="info-val">Open to Work</span><span class="info-dot" style="background:var(--teal);box-shadow:0 0 8px rgba(62,207,178,0.6)"></span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ━━━━ PROJECTS ━━━━ -->
-<section id="projects" class="section">
+<!-- ━━━━ HOW I WORK ━━━━ -->
+<section id="approach" class="section">
   <div class="section-inner">
     <div class="section-label reveal">
       <span class="section-num">06</span>
+      <h2 class="section-title">How I Work</h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="work-grid">
+      <div class="work-card reveal">
+        <h3>Define the problem</h3>
+        <p>Who has a problem? What does it cost them? How do we see that it got better?</p>
+        <a href="https://github.com/rubak714/handofflens/blob/main/docs/01-problem-and-pilot.md" target="_blank">Example: a case study with a pilot</a>
+      </div>
+      <div class="work-card reveal d1">
+        <h3>Make a decision</h3>
+        <p>Look at the choices, take one, and write down what is not so good about it.</p>
+        <a href="https://github.com/rubak714/ask-your-pdfs/tree/main/docs/adr" target="_blank">Example: six decisions</a>
+      </div>
+      <div class="work-card reveal d2">
+        <h3>Test the behavior</h3>
+        <p>Test with new examples, and read the wrong answers too.</p>
+        <a href="https://github.com/rubak714/ask-your-pdfs/blob/main/docs/incident-reports/04-the-flattering-exam.md" target="_blank">Example: a test that was too kind</a>
+      </div>
+      <div class="work-card reveal d3">
+        <h3>Explain the trade-offs</h3>
+        <p>Say what does not work yet.</p>
+        <a href="https://github.com/rubak714/spam-detector-api/blob/main/docs/LIMITATIONS.md" target="_blank">Example: a list of limits</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ━━━━ MORE PROJECTS ━━━━ -->
+<section id="projects" class="section">
+  <div class="section-inner">
+    <div class="section-label reveal">
+      <span class="section-num">07</span>
       <h2 class="section-title">More Projects</h2>
       <div class="section-rule"></div>
     </div>
+    <p class="ai-intro reveal">The same order: AI, machine learning, data, cloud.</p>
     <div class="projects-grid">
-      <a class="proj-card featured reveal" href="https://github.com/rubak714/ephemeral-environments-on-aws" target="_blank">
-        <div class="proj-top"><span class="proj-status"><span class="live-dot"></span>Featured</span><span class="proj-arrow">↗</span></div>
-        <div class="proj-name">ephemeral-environments-on-aws</div>
-        <div class="proj-desc">Every pull request gets its own isolated AWS environment. Terraform provisions it, an integration test runs against it, the live URL is posted as a PR comment, and everything is destroyed when the PR closes. No stored AWS credentials.</div>
-        <div class="proj-stack"><span class="proj-tag">AWS</span><span class="proj-tag">Terraform</span><span class="proj-tag">GitHub Actions (OIDC)</span><span class="proj-tag">Lambda</span><span class="proj-tag">API Gateway</span><span class="proj-tag">DynamoDB</span></div>
+      <a class="proj-card reveal" href="https://github.com/rubak714/lunchlever" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--teal)">AI · Workflow</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">LunchLever</div>
+        <div class="proj-desc">A company asks for lunch offers. It drafts a reply with sources, and a person decides.</div>
+        <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">Flask</span><span class="proj-tag">SQL</span><span class="proj-tag">n8n</span></div>
       </a>
-      <a class="proj-card featured reveal d1" href="https://github.com/rubak714/azure-system-administration" target="_blank">
-        <div class="proj-top"><span class="proj-status"><span class="live-dot"></span>Featured</span><span class="proj-arrow">↗</span></div>
-        <div class="proj-name">azure-system-administration</div>
-        <div class="proj-desc">Seven hands-on Azure administration labs: one per AZ-104 exam domain, a Key Vault lab and an end-to-end capstone. Each lab has a break-it-and-fix-it exercise and the matching Azure CLI commands.</div>
-        <div class="proj-stack"><span class="proj-tag">Entra ID</span><span class="proj-tag">RBAC</span><span class="proj-tag">VNets</span><span class="proj-tag">VM Scale Sets</span><span class="proj-tag">Monitor</span><span class="proj-tag">Key Vault</span></div>
-      </a>
-      <a class="proj-card reveal d2" href="https://github.com/rubak714/enterprise-helpdesk-ad-lab" target="_blank">
-        <div class="proj-top"><span class="proj-status" style="color:var(--blue)"><span class="live-dot" style="background:var(--blue);box-shadow:none"></span>Enterprise Lab</span><span class="proj-arrow">↗</span></div>
-        <div class="proj-name">enterprise-helpdesk-ad-lab</div>
-        <div class="proj-desc">Simulated company IT environment covering identity, helpdesk, servers, monitoring, automation and security as one integrated system.</div>
-        <div class="proj-stack"><span class="proj-tag">AD DS</span><span class="proj-tag">osTicket</span><span class="proj-tag">Linux</span><span class="proj-tag">Prometheus</span><span class="proj-tag">Ansible</span></div>
-      </a>
-      <a class="proj-card reveal" href="https://github.com/rubak714/azure-data-platform-terraform" target="_blank">
-        <div class="proj-top"><span class="proj-status" style="color:var(--ice)"><span class="live-dot" style="background:var(--ice);box-shadow:none"></span>Infrastructure as Code</span><span class="proj-arrow">↗</span></div>
-        <div class="proj-name">azure-data-platform-terraform</div>
-        <div class="proj-desc">Azure data platform as reusable Terraform modules, deployed through a CI/CD pipeline.</div>
-        <div class="proj-stack"><span class="proj-tag">Terraform</span><span class="proj-tag">ADLS Gen2</span><span class="proj-tag">Key Vault</span><span class="proj-tag">GitHub Actions</span></div>
+      <a class="proj-card reveal d1" href="https://github.com/rubak714/recallroute" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--teal)">AI · Learning app</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">RecallRoute</div>
+        <div class="proj-desc">It turns your notes into learning cards. A small AI starts, and a bigger one helps if needed. In my test, the big AI alone was better.</div>
+        <div class="proj-stack"><span class="proj-tag">Go</span><span class="proj-tag">Flutter</span><span class="proj-tag">PostgreSQL</span><span class="proj-tag">Ollama</span></div>
       </a>
       <a class="proj-card reveal d2" href="https://github.com/rubak714/fairness-audit-ai" target="_blank">
-        <div class="proj-top"><span class="proj-status" style="color:var(--rose)"><span class="live-dot" style="background:var(--rose);box-shadow:none"></span>Model Evaluation</span><span class="proj-arrow">↗</span></div>
-        <div class="proj-name">fairness-audit-ai</div>
-        <div class="proj-desc">Fairness metrics (statistical parity, disparate impact, equal opportunity) and a counterfactual probe that checks whether a language model's answer changes when gendered terms are swapped.</div>
-        <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">LLM Evaluation</span></div>
+        <div class="proj-top"><span class="proj-status" style="color:var(--rose)">Machine learning · Fairness</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">Fairness Audit</div>
+        <div class="proj-desc">Does the computer treat everybody the same? This checks it, for a model and for a chatbot.</div>
+        <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">LLM evaluation</span></div>
+      </a>
+      <a class="proj-card reveal" href="https://doi.org/10.1016/j.bspc.2025.107762" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--rose)">Research · Elsevier 2025</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">MitoSkel</div>
+        <div class="proj-desc">An AI tool that finds tiny parts of cells in microscope pictures. I marked pictures and helped with the Python window. Second author.</div>
+        <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">Computer vision</span><span class="proj-tag">GUI</span></div>
+      </a>
+      <a class="proj-card reveal d1" href="https://github.com/rubak714/handofflens" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--violet)">Data · Operations</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">HandoffLens</div>
+        <div class="proj-desc">Work gets passed from team to team. Where does it get stuck? 5% of the handoffs hold 65% of all the waiting.</div>
+        <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">pandas</span><span class="proj-tag">Streamlit</span></div>
+      </a>
+      <a class="proj-card reveal d2" href="https://rubak714.github.io/invoice-review-desk/" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--violet)">Automation</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">Invoice Review Desk</div>
+        <div class="proj-desc">The bill says 1,275 euros, the order says 1,250. It finds this, and a person decides. Try it in your browser.</div>
+        <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">Flask</span><span class="proj-tag">SQLite</span></div>
+      </a>
+      <a class="proj-card reveal" href="https://github.com/rubak714/ephemeral-environments-on-aws" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--blue)">Cloud · AWS</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">AWS Test Environments</div>
+        <div class="proj-desc">Every code change gets its own small test world. Afterwards it is thrown away.</div>
+        <div class="proj-stack"><span class="proj-tag">AWS</span><span class="proj-tag">Terraform</span><span class="proj-tag">GitHub Actions</span></div>
+      </a>
+      <a class="proj-card reveal d1" href="https://github.com/rubak714/azure-system-administration" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--blue)">Cloud · Azure</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">Azure Labs</div>
+        <div class="proj-desc">Seven exercises for running things in the Microsoft cloud. In each one, I break something and fix it.</div>
+        <div class="proj-stack"><span class="proj-tag">Entra ID</span><span class="proj-tag">Networks</span><span class="proj-tag">Key Vault</span></div>
+      </a>
+      <a class="proj-card reveal d2" href="https://github.com/rubak714/azure-data-platform-terraform" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--blue)">Cloud · Data</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">Azure Data Platform</div>
+        <div class="proj-desc">A place for data in the cloud, built from reusable Terraform parts.</div>
+        <div class="proj-stack"><span class="proj-tag">Terraform</span><span class="proj-tag">ADLS Gen2</span><span class="proj-tag">GitHub Actions</span></div>
       </a>
       <a class="proj-card reveal" href="https://github.com/rubak714/DevOps-Projects-K8s-Terraform-Helm-GCP-CI-CD" target="_blank">
-        <div class="proj-top"><span class="proj-status" style="color:var(--orange)"><span class="live-dot" style="background:var(--orange);box-shadow:none"></span>128 Commits</span><span class="proj-arrow">↗</span></div>
-        <div class="proj-name">DevOps Projects: K8s Terraform Helm</div>
-        <div class="proj-desc">GitHub Actions pipelines, Kubernetes with Helm, Terraform GCP provisioning, Dockerfile builds and feature branch workflows.</div>
-        <div class="proj-stack"><span class="proj-tag">K8s</span><span class="proj-tag">Helm</span><span class="proj-tag">Terraform</span><span class="proj-tag">GCP</span><span class="proj-tag">Actions</span></div>
+        <div class="proj-top"><span class="proj-status" style="color:var(--blue)">Cloud · Kubernetes</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">Kubernetes and Helm</div>
+        <div class="proj-desc">Exercises that build, test and start programs on Google Cloud.</div>
+        <div class="proj-stack"><span class="proj-tag">Kubernetes</span><span class="proj-tag">Helm</span><span class="proj-tag">Terraform</span><span class="proj-tag">GCP</span></div>
       </a>
-      <a class="proj-card reveal d1" href="https://doi.org/10.1016/j.bspc.2025.107762" target="_blank">
-        <div class="proj-top"><span class="proj-status" style="color:var(--rose)"><span class="live-dot" style="background:var(--rose);box-shadow:none"></span>Published · Elsevier 2025</span><span class="proj-arrow">↗</span></div>
-        <div class="proj-name">MitoSkel</div>
-        <div class="proj-desc">AI tool for semantic segmentation and quantification of mitochondria from light microscopy images. I contributed image annotation and the Python interface during my research internship at CECAD. Second author.</div>
-        <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">Computer Vision</span><span class="proj-tag">GUI</span><span class="proj-tag">Elsevier</span></div>
+      <a class="proj-card reveal d1" href="https://github.com/rubak714/Master-s-Projects-at-German-University" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--amber)">University</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">Master's Projects</div>
+        <div class="proj-desc">Machine learning, cloud and network projects from my time at TH Köln.</div>
+        <div class="proj-stack"><span class="proj-tag">Machine learning</span><span class="proj-tag">Python</span><span class="proj-tag">Networks</span></div>
       </a>
-      <a class="proj-card reveal d2" href="https://github.com/rubak714/Master-s-Projects-at-German-University" target="_blank">
-        <div class="proj-top"><span class="proj-status" style="color:var(--amber)"><span class="live-dot" style="background:var(--amber);box-shadow:none"></span>Academic</span><span class="proj-arrow">↗</span></div>
-        <div class="proj-name">Master's Projects · TH Köln</div>
-        <div class="proj-desc">Applied IT, cloud, networking and multi-tier systems from the M.Sc. programme, including the thesis work on missing data imputation with GAIN, VAE and autoencoders.</div>
-        <div class="proj-stack"><span class="proj-tag">Machine Learning</span><span class="proj-tag">Deep Learning</span><span class="proj-tag">Data Analysis</span><span class="proj-tag">Networking</span><span class="proj-tag">TensorFlow</span><span class="proj-tag">Python</span></div>
+      <a class="proj-card reveal d2" href="https://github.com/rubak714/enterprise-helpdesk-ad-lab" target="_blank">
+        <div class="proj-top"><span class="proj-status" style="color:var(--ice)">Systems</span><span class="proj-arrow">↗</span></div>
+        <div class="proj-name">IT Helpdesk Lab</div>
+        <div class="proj-desc">A small pretend company with users, servers and support tickets.</div>
+        <div class="proj-stack"><span class="proj-tag">Active Directory</span><span class="proj-tag">Linux</span><span class="proj-tag">Ansible</span></div>
       </a>
     </div>
   </div>
 </section>
 
-<!-- ━━━━ CERTIFICATIONS ━━━━ -->
+<!-- ━━━━ DEGREES AND CERTIFICATES ━━━━ -->
 <section id="certifications" class="section section-alt">
   <div class="section-inner">
     <div class="section-label reveal">
-      <span class="section-num">07</span>
-      <h2 class="section-title">Certifications and Awards</h2>
+      <span class="section-num">08</span>
+      <h2 class="section-title">Degrees and Certificates</h2>
       <div class="section-rule"></div>
     </div>
-    <h3 class="cert-subhead reveal">Industry certifications</h3>
-    <div class="cert-grid">
-      <div class="cert-card reveal">
-        <div class="cert-issuer" style="color:var(--blue)">Microsoft</div>
-        <div class="cert-name">Azure Administrator Associate</div>
-        <div class="cert-meta">AZ-104 · Credential 9A3AB87CB930C9A4</div>
-        <div class="cert-meta" style="color:var(--amber)">Earned August 2026</div>
-        <a class="cert-badge badge-earned" href="https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902" target="_blank">✓ Verified</a>
-      </div>
-      <div class="cert-card reveal d1">
-        <div class="cert-issuer" style="color:var(--violet)">HashiCorp</div>
-        <div class="cert-name">Terraform Associate (004)</div>
-        <div class="cert-meta">HashiCorp Certified · Credly badge</div>
-        <div class="cert-meta" style="color:var(--amber)">Earned June 2026</div>
-        <a class="cert-badge badge-earned" href="https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6" target="_blank">✓ Verified</a>
-      </div>
-      <div class="cert-card reveal d2">
-        <div class="cert-issuer" style="color:var(--blue)">Microsoft</div>
-        <div class="cert-name">Azure Fundamentals</div>
-        <div class="cert-meta">AZ-900 · Credential D7BB95205F89A886</div>
-        <div class="cert-meta" style="color:var(--amber)">Earned May 13, 2026</div>
-        <a class="cert-badge badge-earned" href="https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/D7BB95205F89A886?sharingId=540EF4559245D902" target="_blank">✓ Verified</a>
-      </div>
-    </div>
-
-    <h3 class="cert-subhead reveal">Academic record and awards</h3>
+    <h3 class="cert-subhead reveal">Research, degree and awards</h3>
     <div class="cert-grid">
       <div class="cert-card reveal">
         <div class="cert-issuer" style="color:var(--teal)">TH Köln</div>
@@ -1878,48 +1901,81 @@ footer {
       </div>
     </div>
 
-    <h3 class="cert-subhead reveal">Courses and training</h3>
-    <div class="course-grid">
-      <div class="course-col reveal">
-        <div class="cert-card ">
-          <div class="cert-issuer" style="color:var(--ice)">Cisco Networking Academy · TH Köln</div>
-          <div class="cert-name">Networking and Security</div>
-          <div class="cert-meta">Instructor-led courses with course completion certificates. The three CCNAv7 courses together are the full CCNA curriculum.</div>
+    <h3 class="cert-subhead reveal">AI, machine learning and data courses</h3>
+    <div class="reveal">
+        <div class="cert-card">
+          <div class="cert-issuer" style="color:var(--rose)">Coursera · IBM · LinkedIn Learning · AWS</div>
+          <div class="cert-name">Machine Learning and Data</div>
           <ul class="course-list">
-          <li><span>CCNAv7: Enterprise Networking, Security, and Automation</span><span class="c-date">Jul 2022</span></li>
-          <li><span>CCNAv7: Switching, Routing, and Wireless Essentials</span><span class="c-date">May 2022</span></li>
-          <li><span>CCNAv7: Introduction to Networks</span><span class="c-date">Jan 2021</span></li>
-          <li><span>DevNet Associate</span><span class="c-date">Mar 2023</span></li>
-          <li><span>Cybersecurity Essentials</span><span class="c-date">Nov 2020</span></li>
+          <li><span>Machine Learning on AWS (Technical) <span class="c-by">· AWS Partner training</span></span><span class="c-date">Mar 2023</span></li>
+          <li><span>Image Noise Reduction with Auto-encoders using TensorFlow <span class="c-by">· Coursera Project Network</span> · <a href="https://coursera.org/verify/M8GAUK66X27B" target="_blank">Verify</a></span><span class="c-date">Mar 2023</span></li>
+          <li><span>Building Deep Learning Applications with Keras 2.0 <span class="c-by">· LinkedIn Learning</span></span><span class="c-date">Jan 2022</span></li>
+          <li><span>Fake News Detection with Machine Learning <span class="c-by">· Coursera Project Network</span> · <a href="https://coursera.org/verify/KJ73N5LYCVQS" target="_blank">Verify</a></span><span class="c-date">Jan 2022</span></li>
+          <li><span>Breast Cancer Prediction Using Machine Learning <span class="c-by">· Coursera Project Network</span> · <a href="https://coursera.org/verify/PCTGUYQJGXQT" target="_blank">Verify</a></span><span class="c-date">Jan 2022</span></li>
+          <li><span>Data Analysis with Python <span class="c-by">· IBM via Coursera</span> · <a href="https://coursera.org/verify/24NW2WXU6SFZ" target="_blank">Verify</a></span><span class="c-date">Jan 2022</span></li>
           </ul>
         </div>
-        <div class="cert-card ">
-          <div class="cert-issuer" style="color:var(--orange)">AWS Partner Training</div>
-          <div class="cert-name">Cloud Trainings</div>
-          <div class="cert-meta">One-day classroom trainings during the Detecon internship.</div>
+    </div>
+
+    <h3 class="cert-subhead reveal">Cloud certificates (official exams)</h3>
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-issuer" style="color:var(--blue)">Microsoft</div>
+        <div class="cert-name">Azure Administrator Associate</div>
+        <div class="cert-meta">AZ-104 · Credential 9A3AB87CB930C9A4</div>
+        <div class="cert-meta" style="color:var(--amber)">Earned August 2026</div>
+        <a class="cert-badge badge-earned" href="https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/9A3AB87CB930C9A4?sharingId=540EF4559245D902" target="_blank">✓ Verified</a>
+      </div>
+      <div class="cert-card reveal d1">
+        <div class="cert-issuer" style="color:var(--violet)">HashiCorp</div>
+        <div class="cert-name">Terraform Associate (004)</div>
+        <div class="cert-meta">HashiCorp Certified · Credly badge</div>
+        <div class="cert-meta" style="color:var(--amber)">Earned June 2026</div>
+        <a class="cert-badge badge-earned" href="https://www.credly.com/badges/4cbcf82b-53d2-4b27-b8a3-acea9ab9c0d6" target="_blank">✓ Verified</a>
+      </div>
+      <div class="cert-card reveal d2">
+        <div class="cert-issuer" style="color:var(--blue)">Microsoft</div>
+        <div class="cert-name">Azure Fundamentals</div>
+        <div class="cert-meta">AZ-900 · Credential D7BB95205F89A886</div>
+        <div class="cert-meta" style="color:var(--amber)">Earned May 13, 2026</div>
+        <a class="cert-badge badge-earned" href="https://learn.microsoft.com/api/credentials/share/en-us/RubaiyaKabirPranti-9870/D7BB95205F89A886?sharingId=540EF4559245D902" target="_blank">✓ Verified</a>
+      </div>
+    </div>
+
+    <h3 class="cert-subhead reveal">More courses</h3>
+    <div class="course-grid">
+      <div class="course-col reveal">
+        <div class="cert-card">
+          <div class="cert-issuer" style="color:var(--teal)">Online courses</div>
+          <div class="cert-name">Programming</div>
           <ul class="course-list">
-          <li><span>Machine Learning on AWS (Technical)</span><span class="c-date">Mar 2023</span></li>
+          <li><span>Object-Oriented Programming in Python <span class="c-by">· DataCamp</span></span><span class="c-date">Oct 2022</span></li>
+          <li><span>Python Entry-Level Programmer (PCEP-30-02) preparation course <span class="c-by">· KodeKloud</span></span><span class="c-date">Mar 2023</span></li>
+          <li><span>Programming for Everybody (Getting Started with Python) <span class="c-by">· University of Michigan via Coursera</span></span><span class="c-date">Aug 2020</span></li>
+          <li><span>Full Stack Web Development <span class="c-by">· Shikhbe Shobai</span></span><span class="c-date">Oct 2020</span></li>
+          </ul>
+        </div>
+        <div class="cert-card">
+          <div class="cert-issuer" style="color:var(--orange)">AWS Partner · KodeKloud</div>
+          <div class="cert-name">Cloud</div>
+          <ul class="course-list">
+          <li><span>GCP DevOps Project <span class="c-by">· KodeKloud</span></span><span class="c-date">Feb 2024</span></li>
           <li><span>AWS Cloud Practitioner Essentials</span><span class="c-date">Oct 2022</span></li>
           <li><span>Containers on AWS (Technical)</span><span class="c-date">Sep 2022</span></li>
           </ul>
         </div>
       </div>
       <div class="course-col reveal d1">
-        <div class="cert-card ">
-          <div class="cert-issuer" style="color:var(--teal)">Online courses</div>
-          <div class="cert-name">Programming, Data, Machine Learning and DevOps</div>
-          <div class="cert-meta">Online courses with completion certificates.</div>
+        <div class="cert-card">
+          <div class="cert-issuer" style="color:var(--ice)">Cisco Networking Academy · TH Köln</div>
+          <div class="cert-name">Networks</div>
+          <div class="cert-meta">The three CCNAv7 courses together are the full CCNA curriculum.</div>
           <ul class="course-list">
-          <li><span>GCP DevOps Project <span class="c-by">· KodeKloud</span></span><span class="c-date">Feb 2024</span></li>
-          <li><span>Image Noise Reduction with Auto-encoders using TensorFlow <span class="c-by">· Coursera Project Network</span> · <a href="https://coursera.org/verify/M8GAUK66X27B" target="_blank">Verify</a></span><span class="c-date">Mar 2023</span></li>
-          <li><span>Python Entry-Level Programmer (PCEP-30-02) preparation course <span class="c-by">· KodeKloud</span></span><span class="c-date">Mar 2023</span></li>
-          <li><span>Object-Oriented Programming in Python <span class="c-by">· DataCamp</span></span><span class="c-date">Oct 2022</span></li>
-          <li><span>Data Analysis with Python <span class="c-by">· IBM via Coursera</span> · <a href="https://coursera.org/verify/24NW2WXU6SFZ" target="_blank">Verify</a></span><span class="c-date">Jan 2022</span></li>
-          <li><span>Building Deep Learning Applications with Keras 2.0 <span class="c-by">· LinkedIn Learning</span></span><span class="c-date">Jan 2022</span></li>
-          <li><span>Fake News Detection with Machine Learning <span class="c-by">· Coursera Project Network</span> · <a href="https://coursera.org/verify/KJ73N5LYCVQS" target="_blank">Verify</a></span><span class="c-date">Jan 2022</span></li>
-          <li><span>Breast Cancer Prediction Using Machine Learning <span class="c-by">· Coursera Project Network</span> · <a href="https://coursera.org/verify/PCTGUYQJGXQT" target="_blank">Verify</a></span><span class="c-date">Jan 2022</span></li>
-          <li><span>Full Stack Web Development <span class="c-by">· Shikhbe Shobai</span></span><span class="c-date">Oct 2020</span></li>
-          <li><span>Programming for Everybody (Getting Started with Python) <span class="c-by">· University of Michigan via Coursera</span></span><span class="c-date">Aug 2020</span></li>
+          <li><span>CCNAv7: Enterprise Networking, Security, and Automation</span><span class="c-date">Jul 2022</span></li>
+          <li><span>CCNAv7: Switching, Routing, and Wireless Essentials</span><span class="c-date">May 2022</span></li>
+          <li><span>CCNAv7: Introduction to Networks</span><span class="c-date">Jan 2021</span></li>
+          <li><span>DevNet Associate</span><span class="c-date">Mar 2023</span></li>
+          <li><span>Cybersecurity Essentials</span><span class="c-date">Nov 2020</span></li>
           </ul>
         </div>
       </div>
@@ -1930,14 +1986,14 @@ footer {
 <!-- ━━━━ CONTACT ━━━━ -->
 <section id="contact" class="section">
   <div class="section-inner">
-    <div class="contact-heading reveal">Ready to <em>contribute</em></div>
-    <p class="contact-sub reveal">Looking for a graduate or junior role in AI engineering, automation, data or cloud platforms. Based in Bonn, Germany.</p>
+    <div class="contact-heading reveal">Do you have a <em>junior role</em>?</div>
+    <p class="contact-sub reveal">Or an internship in AI or machine learning? Write to me on LinkedIn. I am happy to show you a project, what works in it, and what does not.</p>
     <div class="contact-links reveal">
       <a class="c-link c-link-primary" href="https://www.linkedin.com/in/rubkp110/" target="_blank">↗ LinkedIn</a>
       <a class="c-link c-link-gh"  href="https://github.com/rubak714" target="_blank">⌥ GitHub</a>
-      <a class="c-link c-link-thm" href="https://tryhackme.com/p/Birdybird00" target="_blank">⬡ TryHackMe</a>
       <a class="c-link c-link-gh"  href="https://scholar.google.com/citations?user=dtcxCoIAAAAJ" target="_blank">◈ Google Scholar</a>
       <a class="c-link c-link-cr"  href="https://www.credly.com/users/rubaiya110/badges" target="_blank">✦ Credly</a>
+      <a class="c-link c-link-thm" href="https://tryhackme.com/p/Birdybird00" target="_blank">⬡ TryHackMe</a>
     </div>
     <div class="contact-chips reveal">
       <div class="cc-chip" style="--cc:var(--teal)">📍 Bonn, Germany</div>
@@ -1951,7 +2007,7 @@ footer {
 
 <footer>
   <span>Rubaiya Kabir Pranti · Bonn, Germany · 2026</span>
-  <span>AI · Automation · Systems · Data</span>
+  <span>AI · Machine Learning · Cloud</span>
 </footer>
 
 <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -2066,12 +2122,9 @@ resize(); init(); loop();
 
 /* ── TYPED TEXT ── */
 const lines = [
-  'Graduate AI & Automation Engineer',
-  'Administration · Support · Data · Research',
-  'Cloud · Systems · Networks · Machine Learning',
-  'CloudOps · MLOps · LLMOps',
-  'M.Sc. Communication Systems & Networks | TH Köln',
-  'AZ-104 · Terraform Associate · AZ-900',
+  'Graduate AI & Machine Learning Engineer',
+  'AI · Machine Learning · Cloud',
+  'Looking for a junior role or an internship',
 ];
 let li = 0, ci = 0, deleting = false;
 const el = document.getElementById('typed-text');
