@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AisleRank: the hand sort</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- This page is only the empty stage. game-data.js brings the parcels, game.js brings the rules. -->
+<header>
+  <p class="stamp">AISLERANK · SORT BY HAND</p>
+  <h1>Can you sort better than the machines?</h1>
+  <p>A shopper typed a search. Six products came down the belt. Tap them in the order <b>you</b> would show
+    them, best first. People judged these products before, and two machines sorted them too.</p>
+</header>
+<main>
+  <section id="round" aria-live="polite">
+    <p id="count"></p>
+    <h2 id="query"></h2>
+    <ul id="belt"></ul>
+    <p class="buttons"><button id="undo">Undo</button><button id="next" class="main">Close the parcel</button></p>
+    <div id="result"></div>
+  </section>
+  <!-- Hidden until the last parcel is closed. -->
+  <section id="report" hidden>
+    <h2>Shift report</h2>
+    <table><thead><tr><th>Sorter</th><th>Score</th><th>Mis-sorts at the front</th></tr></thead><tbody id="rows"></tbody></table>
+    <p id="verdict"></p>
+    <p class="buttons"><button id="save" class="main">Save my sort as a file</button><button id="again">Work another shift</button></p>
+  </section>
+</main>
+<footer>
+  <p>A score of 1 means the best possible order. The products and judgements come from the
+    <a href="https://github.com/amazon-science/esci-data">Shopping Queries Dataset</a>. This is a learning project
+    without any connection to a shop. Nothing you do here leaves your browser.
+    <a href="https://github.com/rubak714/aislerank">How it works</a></p>
+</footer>
+<script src="game-data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
