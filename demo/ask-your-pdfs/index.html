@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask Your PDFs, recorded demo</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: #fbfaf7; color: #1f2328; font: 16px/1.55 system-ui, sans-serif; }
+  .note { margin: 0; padding: 10px 20px; background: #fef3c7; font-size: .95rem; }
+  main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 48px; }
+  h1 { margin: 0 0 8px; font-size: 1.8rem; line-height: 1.2; }
+  h2 { margin: 26px 0 8px; font-size: 1.05rem; }
+  a { color: #0b5c56; }
+  .why { max-width: 75ch; margin: 0 0 8px; }
+  #questions { display: flex; flex-wrap: wrap; gap: 8px; }
+  #questions button { font: inherit; font-size: .92rem; text-align: left; cursor: pointer; color: inherit;
+    background: #fff; border: 1px solid #dcd9d1; border-radius: 10px; padding: 7px 13px; }
+  #questions button[aria-pressed=true] { background: #0b5c56; border-color: #0b5c56; color: #fff; }
+  button:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+  #result { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; margin-top: 26px; align-items: start; }
+  #answer { margin: 0 0 14px; font-size: 1.25rem; }
+  #source { background: #e4f0ee; border-left: 5px solid #0b5c56; border-radius: 8px; padding: 12px 16px; }
+  #source p { margin: 0; }
+  .muted { color: #5b616a; font-size: .92rem; }
+  img { display: block; width: 100%; border: 1px solid #dcd9d1; border-radius: 8px; background: #fff; }
+  @media (max-width: 800px) { #result { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<p class="note"><b>Recorded demo.</b> These are real answers of a small AI model about three invented files. It does not run live on this page, so you choose from recorded questions.
+<a href="https://github.com/rubak714/ask-your-pdfs">Code and who did what</a></p>
+<main>
+  <h1>Ask Your PDFs</h1>
+  <p class="why"><b>The problem:</b> the answer is somewhere in a long manual, a contract or a scanned letter, and people lose time looking for it. A chatbot is quick, but it can invent an answer, and private files should not go to a stranger's computer.</p>
+  <p class="why"><b>What this does:</b> it runs on one computer, answers from the files, and marks the sentence in yellow. If the files hold no answer, it says so.</p>
+  <h2>Choose a question</h2>
+  <div id="questions"></div>
+  <section id="result" aria-live="polite">
+    <div>
+      <p id="answer"></p>
+      <div id="source"><p><b id="place"></b></p><p id="sentence"></p></div>
+      <p class="muted" id="time"></p>
+      <h2>How good is it?</h2>
+      <p>In a harder test with a real manual of 1,125 pages, 26 of 30 answers were right. It said no to all 8 questions that the manual cannot answer. <a href="https://github.com/rubak714/ask-your-pdfs/blob/main/docs/results.md">All results and mistakes</a></p>
+    </div>
+    <img id="picture" alt="">
+  </section>
+</main>
+<script>
+const entries = [{"question": "How many days of paid leave do full-time staff get?", "answer": "Full-time employees receive 29 days of paid leave per calendar year [1].", "seconds": 14.3, "file": "employee-handbook.pdf", "page": 2, "sentence": "Employee handbook, page 2 Annual leave Full-time employees receive 29 days of paid leave per calendar year.", "picture": "page-0.webp"}, {"question": "Until when can I use leave days left over from last year?", "answer": "Leave days left over from last year expire on 31 March [2].", "seconds": 8.7, "file": "employee-handbook.pdf", "page": 2, "sentence": "They expire on 31 March.", "picture": "page-1.webp"}, {"question": "From which day of illness do I need a doctor's certificate?", "answer": "From the fourth calendar day of illness, a doctor's certificate is needed [1].", "seconds": 10.3, "file": "employee-handbook.pdf", "page": 3, "sentence": "A doctor's certificate is needed from the fourth calendar day of illness.", "picture": "page-2.webp"}, {"question": "How much does the company pay towards my home desk?", "answer": "The company pays 350 euros towards a home desk, chair, or screen. [1]", "seconds": 12.2, "file": "employee-handbook.pdf", "page": 4, "sentence": "The company pays a single amount of 350 euros towards a desk, chair or screen at home.", "picture": "page-3.webp"}, {"question": "What is the hotel limit per night in a capital city?", "answer": "The hotel limit per night in a capital city is 170 euros [1].", "seconds": 11.4, "file": "employee-handbook.pdf", "page": 5, "sentence": "Hotels are covered up to 130 euros a night, or 170 euros in capital cities.", "picture": "page-4.webp"}, {"question": "How long is the notice period after probation?", "answer": "The notice period after probation is two months to the end of a month [1].", "seconds": 7.3, "file": "employee-handbook.pdf", "page": 6, "sentence": "After probation the notice period is two months to the end of a month.", "picture": "page-5.webp"}, {"question": "Which dishwasher program does not dry the dishes?", "answer": "The Quick 45 program does not dry the dishes [2].", "seconds": 10.3, "file": "dishwasher-manual.pdf", "page": 2, "sentence": "This program does not dry.", "picture": "page-6.webp"}, {"question": "What does error E24 mean?", "answer": "Error E24 means water does not drain. This requires cleaning the filter and checking the drain hose for a blockage [1].", "seconds": 11.8, "file": "dishwasher-manual.pdf", "page": 4, "sentence": "E24: water does not drain.", "picture": "page-7.webp"}, {"question": "How long is the warranty on the motor?", "answer": "The warranty on the motor is ten years [1].", "seconds": 9.1, "file": "dishwasher-manual.pdf", "page": 5, "sentence": "The motor is covered for ten years.", "picture": "page-8.webp"}, {"question": "When is the lift out of service?", "answer": "The lift is out of service from 7 April to 25 April [1].", "seconds": 10.4, "file": "tenant-notice-scan.pdf", "page": 1, "sentence": "Lindenhof PropertyManagement (fictional) 14March2025 Notice to all tenants, Lindenhof 8 Deartenants, The lift will be out of service from 7 April to 25 April while the control system is replaced.", "picture": "page-9.webp"}, {"question": "Who gets my key if I am not home for the boiler inspection?", "answer": "If you are not home for the boiler inspection, you should leave a key with the caretaker, Mr Okafor, in room 0.03 [1].", "seconds": 11.6, "file": "tenant-notice-scan.pdf", "page": 1, "sentence": "If you cannot be there,leave a key with the caretaker,Mr Okafor, in room 0.03.", "picture": "page-10.webp"}, {"question": "How much is the heating advance payment from May?", "answer": "From 1 May, the monthly advance payment for heating rises from 85 euros to 97 euros [1]. Therefore, the heating advance payment from May is 97 euros [1].", "seconds": 10.1, "file": "tenant-notice-scan.pdf", "page": 1, "sentence": "From 1 May the monthly advance payment for heating rises from 85 euros to 97 euros.", "picture": "page-11.webp"}, {"question": "What is the company's revenue?", "answer": "I could not find that in your files.", "seconds": 5.8}, {"question": "How loud is the dishwasher in decibels?", "answer": "I could not find that in your files.", "seconds": 6.3}, {"question": "When does the garbage collection come?", "answer": "I could not find that in your files.", "seconds": 5.9}, {"question": "How many bonus payments do employees receive?", "answer": "I could not find that in your files.", "seconds": 7.2}];
+const $ = id => document.getElementById(id);
+
+// Text from the model and from the files is only set with textContent, never as HTML.
+function show(entry, button) {
+  document.querySelectorAll('#questions button').forEach(b => b.setAttribute('aria-pressed', b === button));
+  $('answer').textContent = entry.answer.replace(/\s*\[\d+\]/g, '');
+  $('source').hidden = $('picture').hidden = !entry.picture;
+  if (entry.picture) {
+    $('place').textContent = `${entry.file}, page ${entry.page}`;
+    $('sentence').textContent = entry.sentence;
+    $('picture').src = entry.picture;
+    $('picture').alt = `Page ${entry.page} of ${entry.file} with the sentence marked: ${entry.sentence}`;
+  }
+  $('time').textContent = `The recorded answer took ${entry.seconds} seconds on 4 processor cores.`;
+}
+
+for (const entry of entries) {
+  const button = Object.assign(document.createElement('button'), { textContent: entry.question });
+  button.onclick = () => {
+    show(entry, button);
+    // On a phone the answer is below the long list, so I bring it into view.
+    if ($('result').getBoundingClientRect().top > innerHeight * 0.8) $('result').scrollIntoView({ behavior: 'smooth' });
+  };
+  $('questions').append(button);
+}
+const first = entries.findIndex(e => e.question.includes('heating'));
+show(entries[first], $('questions').children[first]);
+</script>
+</body>
+</html>
