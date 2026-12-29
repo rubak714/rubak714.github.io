@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HELD-17 · OpsLens</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">🔎 OpsLens</a>
+  <nav>
+    <a href="index.html">Incidents</a>
+    <a href="results.html">Results</a>
+  </nav>
+  <span class="fictional">Fictional data · tools can only read</span>
+</header>
+
+<p class="demo"><b>Recorded demo.</b> A real AI model solved these invented incidents on 26 December 2026. Here you see what it asked, what it saw and what it said. Nothing runs live on this page.
+<a href="https://github.com/rubak714/opslens-mcp-incident-copilot">Code and who did what</a></p>
+
+
+<div class="layout">
+<aside>
+  
+  <h2>Draft incidents</h2>
+  <ul>
+    
+    <li><a href="INC-001.html" ><small>INC-001</small>Payroll portal unavailable</a></li>
+    
+    <li><a href="INC-002.html" ><small>INC-002</small>Security warning on the staff wiki</a></li>
+    
+    <li><a href="INC-003.html" ><small>INC-003</small>Orders cannot be submitted</a></li>
+    
+    <li><a href="INC-004.html" ><small>INC-004</small>Reports take forever</a></li>
+    
+    <li><a href="INC-005.html" ><small>INC-005</small>Password problem</a></li>
+    
+    <li><a href="INC-006.html" ><small>INC-006</small>Is the file share down or not?</a></li>
+    
+  </ul>
+  
+  <h2>Held-out incidents</h2>
+  <ul>
+    
+    <li><a href="HELD-01.html" ><small>HELD-01</small>Travel booking gone</a></li>
+    
+    <li><a href="HELD-02.html" ><small>HELD-02</small>HR forms do not load</a></li>
+    
+    <li><a href="HELD-03.html" ><small>HELD-03</small>Cannot book a meeting room</a></li>
+    
+    <li><a href="HELD-04.html" ><small>HELD-04</small>Suppliers cannot log in</a></li>
+    
+    <li><a href="HELD-05.html" ><small>HELD-05</small>Training site looks dangerous</a></li>
+    
+    <li><a href="HELD-06.html" ><small>HELD-06</small>Warning when opening old mails</a></li>
+    
+    <li><a href="HELD-07.html" ><small>HELD-07</small>Cannot submit my expenses</a></li>
+    
+    <li><a href="HELD-08.html" ><small>HELD-08</small>Search finds nothing</a></li>
+    
+    <li><a href="HELD-09.html" ><small>HELD-09</small>Customer records very slow</a></li>
+    
+    <li><a href="HELD-10.html" ><small>HELD-10</small>Time tracking throws me out</a></li>
+    
+    <li><a href="HELD-11.html" ><small>HELD-11</small>Builds are stuck</a></li>
+    
+    <li><a href="HELD-12.html" ><small>HELD-12</small>Messages arrive late</a></li>
+    
+    <li><a href="HELD-13.html" ><small>HELD-13</small>Photo library crawls</a></li>
+    
+    <li><a href="HELD-14.html" ><small>HELD-14</small>Backup failed</a></li>
+    
+    <li><a href="HELD-15.html" ><small>HELD-15</small>Nobody can print</a></li>
+    
+    <li><a href="HELD-16.html" ><small>HELD-16</small>Is the phone directory broken?</a></li>
+    
+    <li><a href="HELD-17.html" aria-current="page"><small>HELD-17</small>Canteen menu does not open</a></li>
+    
+    <li><a href="HELD-18.html" ><small>HELD-18</small>Not working again</a></li>
+    
+    <li><a href="HELD-19.html" ><small>HELD-19</small>Newsletter was not sent</a></li>
+    
+    <li><a href="HELD-20.html" ><small>HELD-20</small>Learning portal is slow</a></li>
+    
+  </ul>
+  
+</aside>
+
+<main>
+  
+  <section class="card report">
+    <p class="label">HELD-17</p>
+    <h1>Canteen menu does not open</h1>
+    <blockquote>I can&#39;t see today&#39;s menu.</blockquote>
+    <dl>
+      <div><dt>Service</dt><dd>canteen-menu</dd></div>
+      <div><dt>People affected</dt><dd>1</dd></div>
+      <div><dt>Work blocked</dt><dd>no</dd></div>
+    </dl>
+  </section>
+
+  <p class="source recorded">
+    ⏺ Recorded run of a real model, qwen3:4b-instruct, 26 December 2026, 16:28 UTC, 73.3 s
+    
+  </p>
+
+  <div class="columns">
+  <section class="card">
+    <h2>🧰 What was asked and seen</h2>
+    <ol class="trace">
+      
+      <li class="seen">
+        <code>get_service_status</code>
+        <span class="arguments">service_id=canteen-menu </span>
+        <pre>[EV-H17-STATUS] up: Start page loaded in 120 ms.</pre>
+      </li>
+      
+      <li class="seen">
+        <code>get_dns_check</code>
+        <span class="arguments">host=canteen-menu.corp.example </span>
+        <pre>[EV-H17-DNS] NOERROR 192.0.2.117</pre>
+      </li>
+      
+      <li class="seen">
+        <code>get_dependency_status</code>
+        <span class="arguments">service_id=canteen-menu </span>
+        <pre>[EV-H17-DEPS] menu-db up: Answers in 5 ms.</pre>
+      </li>
+      
+      <li class="seen">
+        <code>get_recent_alerts</code>
+        <span class="arguments">service_id=canteen-menu </span>
+        <pre>[EV-H17-ALERTS] no alerts</pre>
+      </li>
+      
+    </ol>
+  </section>
+
+  <section class="card answer">
+    <h2>🧭 What the agent says</h2>
+    
+    <p class="cause cause-other">other</p>
+    <p>The service is reported as up and responsive, DNS resolves correctly, and its dependency is healthy with no alerts. These observations indicate the service is functioning as expected.</p>
+    <h3>Cited</h3>
+    <p><code class="id">EV-H17-STATUS</code> <code class="id">EV-H17-DNS</code> <code class="id">EV-H17-DEPS</code> <code class="id">EV-H17-ALERTS</code> </p>
+    
+    <h3>Suggested next step</h3>
+    <p>Ask the user to verify their browser or network connection to confirm if the issue is on their end.</p>
+    
+
+    <h2>✅ Checks</h2>
+    <ul class="checks">
+      <li class="state-passed"><b>Citations</b>
+        <span>Every cited ID was really seen.</span>
+        </li>
+      <li class="state-passed"><b>Severity</b>
+        <span>low</span></li>
+      
+      <li class="state-open"><b>Person</b><span>Nobody has looked at this answer yet.</span></li>
+      
+    </ul>
+    
+  </section>
+  </div>
+
+  <section class="card compare">
+    <h2>⚖️ Compare</h2>
+    <dl>
+      <div><dt>Agent</dt><dd>other</dd></div>
+      <div><dt>Fixed rules</dt><dd>unknown</dd></div>
+      <div><dt>Answer key</dt><dd>unknown ❌</dd></div>
+    </dl>
+    <p>Everything that was observed is healthy.</p>
+  </section>
+
+  
+</main>
+</div>
+
+</body>
+</html>
