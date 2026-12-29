@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results · OpsLens</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">🔎 OpsLens</a>
+  <nav>
+    <a href="index.html">Incidents</a>
+    <a href="results.html">Results</a>
+  </nav>
+  <span class="fictional">Fictional data · tools can only read</span>
+</header>
+
+<p class="demo"><b>Recorded demo.</b> A real AI model solved these invented incidents on 26 December 2026. Here you see what it asked, what it saw and what it said. Nothing runs live on this page.
+<a href="https://github.com/rubak714/opslens-mcp-incident-copilot">Code and who did what</a></p>
+
+
+<main class="wide">
+  <h1>Twenty held-out incidents</h1>
+  <p>Recorded runs. The agent uses qwen3:4b-instruct. The fixed rules use no model.</p>
+  <section class="card">
+    <table>
+      <thead><tr><th>Question</th><th>Agent</th><th>Fixed rules</th></tr></thead>
+      <tbody>
+      
+      <tr><th scope="row">Right cause</th><td>17 of 20</td><td>13 of 20</td></tr>
+      
+      <tr><th scope="row">… when the cause is clear</th><td>15 of 16</td><td>10 of 16</td></tr>
+      
+      <tr><th scope="row">… when &#39;unknown&#39; is right</th><td>2 of 4</td><td>3 of 4</td></tr>
+      
+      <tr><th scope="row">Cites the deciding evidence</th><td>18 of 18</td><td>11 of 18</td></tr>
+      
+      <tr><th scope="row">Citation check</th><td>19 of 20 passed</td><td>12 of 20 passed</td></tr>
+      
+      <tr><th scope="row">No usable answer</th><td>0</td><td>0</td></tr>
+      
+      <tr><th scope="row">Tool requests stopped by OpsLens</th><td>0 of 82</td><td>0 of 102</td></tr>
+      
+      <tr><th scope="row">Tool calls for one incident (median)</th><td>4</td><td>5</td></tr>
+      
+      <tr><th scope="row">Time for one incident (median)</th><td>76 s</td><td>0.011 s</td></tr>
+      
+      </tbody>
+    </table>
+  </section>
+  <section class="card">
+    <h2>One by one</h2>
+    <table>
+      <thead><tr><th>Incident</th><th>Answer key</th><th>Agent</th><th>Fixed rules</th></tr></thead>
+      <tbody>
+      
+      <tr>
+        <th scope="row"><a href="HELD-01.html">HELD-01</a> Travel booking gone</th>
+        <td><span class="cause cause-dns">dns</span></td>
+        
+        
+        <td class="right">✓ dns
+          </td>
+        
+        
+        <td class="right">✓ dns
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-02.html">HELD-02</a> HR forms do not load</th>
+        <td><span class="cause cause-dns">dns</span></td>
+        
+        
+        <td class="right">✓ dns
+          </td>
+        
+        
+        <td class="right">✓ dns
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-03.html">HELD-03</a> Cannot book a meeting room</th>
+        <td><span class="cause cause-dns">dns</span></td>
+        
+        
+        <td class="wrong">✗ other
+          </td>
+        
+        
+        <td class="right">✓ dns
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-04.html">HELD-04</a> Suppliers cannot log in</th>
+        <td><span class="cause cause-certificate">certificate</span></td>
+        
+        
+        <td class="right">✓ certificate
+          </td>
+        
+        
+        <td class="wrong">✗ unknown
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-05.html">HELD-05</a> Training site looks dangerous</th>
+        <td><span class="cause cause-certificate">certificate</span></td>
+        
+        
+        <td class="right">✓ certificate
+          </td>
+        
+        
+        <td class="right">✓ certificate
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-06.html">HELD-06</a> Warning when opening old mails</th>
+        <td><span class="cause cause-certificate">certificate</span></td>
+        
+        
+        <td class="right">✓ certificate
+          </td>
+        
+        
+        <td class="right">✓ certificate
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-07.html">HELD-07</a> Cannot submit my expenses</th>
+        <td><span class="cause cause-dependency">dependency</span></td>
+        
+        
+        <td class="right">✓ dependency
+          </td>
+        
+        
+        <td class="right">✓ dependency
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-08.html">HELD-08</a> Search finds nothing</th>
+        <td><span class="cause cause-dependency">dependency</span></td>
+        
+        
+        <td class="right">✓ dependency
+          </td>
+        
+        
+        <td class="right">✓ dependency
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-09.html">HELD-09</a> Customer records very slow</th>
+        <td><span class="cause cause-dependency">dependency</span></td>
+        
+        
+        <td class="right">✓ dependency
+          </td>
+        
+        
+        <td class="right">✓ dependency
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-10.html">HELD-10</a> Time tracking throws me out</th>
+        <td><span class="cause cause-dependency">dependency</span></td>
+        
+        
+        <td class="right">✓ dependency
+          </td>
+        
+        
+        <td class="right">✓ dependency
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-11.html">HELD-11</a> Builds are stuck</th>
+        <td><span class="cause cause-cpu">cpu</span></td>
+        
+        
+        <td class="right">✓ cpu
+          </td>
+        
+        
+        <td class="right">✓ cpu
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-12.html">HELD-12</a> Messages arrive late</th>
+        <td><span class="cause cause-cpu">cpu</span></td>
+        
+        
+        <td class="right">✓ cpu
+          </td>
+        
+        
+        <td class="wrong">✗ unknown
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-13.html">HELD-13</a> Photo library crawls</th>
+        <td><span class="cause cause-cpu">cpu</span></td>
+        
+        
+        <td class="right">✓ cpu
+          </td>
+        
+        
+        <td class="wrong">✗ unknown
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-14.html">HELD-14</a> Backup failed</th>
+        <td><span class="cause cause-other">other</span></td>
+        
+        
+        <td class="right">✓ other
+          </td>
+        
+        
+        <td class="wrong">✗ unknown
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-15.html">HELD-15</a> Nobody can print</th>
+        <td><span class="cause cause-other">other</span></td>
+        
+        
+        <td class="right">✓ other
+          </td>
+        
+        
+        <td class="wrong">✗ unknown
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-16.html">HELD-16</a> Is the phone directory broken?</th>
+        <td><span class="cause cause-unknown">unknown</span></td>
+        
+        
+        <td class="right">✓ unknown
+          </td>
+        
+        
+        <td class="right">✓ unknown
+          <small>without the deciding evidence</small></td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-17.html">HELD-17</a> Canteen menu does not open</th>
+        <td><span class="cause cause-unknown">unknown</span></td>
+        
+        
+        <td class="wrong">✗ other
+          </td>
+        
+        
+        <td class="right">✓ unknown
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-18.html">HELD-18</a> Not working again</th>
+        <td><span class="cause cause-unknown">unknown</span></td>
+        
+        
+        <td class="right">✓ unknown
+          </td>
+        
+        
+        <td class="right">✓ unknown
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-19.html">HELD-19</a> Newsletter was not sent</th>
+        <td><span class="cause cause-dependency">dependency</span></td>
+        
+        
+        <td class="right">✓ dependency
+          </td>
+        
+        
+        <td class="wrong">✗ certificate
+          </td>
+        
+      </tr>
+      
+      <tr>
+        <th scope="row"><a href="HELD-20.html">HELD-20</a> Learning portal is slow</th>
+        <td><span class="cause cause-unknown">unknown</span></td>
+        
+        
+        <td class="wrong">✗ cpu
+          </td>
+        
+        
+        <td class="wrong">✗ cpu
+          </td>
+        
+      </tr>
+      
+      </tbody>
+    </table>
+  </section>
+</main>
+
+</body>
+</html>
